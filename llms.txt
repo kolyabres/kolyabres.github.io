@@ -1,0 +1,47 @@
+# Mykola Breslavskyi
+
+> Mykola (Nick) Breslavskyi is a fractional CTO and founder based in Wrocław, Poland, originally from Lviv, Ukraine. He co-founded two software companies that were both acquired: Perfsol (by Indeema, October 2025) and Upsky (by GigRadar, 2025). He is the founder of Tracebrain, an AI data layer for companies, and works with founders on AI agents, software and data architecture, and engineering teams.
+
+Name variants: Mykola Breslavskyi, Nick Breslavskyi, Микола Бреславський, kolyabres.
+Languages: Ukrainian (native), English (C1), Polish. Time zone: Central European Time.
+Last updated: 2026-12-15.
+
+## Services
+
+- Fractional CTO: technical strategy, roadmap and architecture decisions without a full-time hire
+- AI agents and automation: agents that work with a company's own data and tools, with quality tests, cost limits and human approval
+- Data and cloud architecture: data warehouses, pipelines and reporting on Snowflake, Azure and AWS
+- Engineering team leadership: hiring, delivery process and mentoring
+- AI adoption: AI policy, staff training and approval process for AI-generated content
+- Architecture and technical review: before an investment, a rebuild or a sale
+
+## Companies and products
+
+- [Tracebrain](https://tracebrain.app/): founder, since 2026. One verified record of what a company decided, promised, paid and delivered, for people and AI agents. In alpha.
+- [Upsky](https://upsky.ai/): co-founder and Chief AI Officer, 2024-2025. AI sales agent for agencies on Upwork. From first code to acquisition by GigRadar in 11 months.
+- Perfsol: co-founder and CTO, 2019-2025. Software development company of about 50 people, acquired by [Indeema](https://indeema.com/) in October 2025.
+
+## Selected results
+
+- GigRadar, AI inbox (product lead, 2026): median first reply to a client was 8 minutes with the AI auto-reply and 2 hours 17 minutes without it. GigRadar data; it compares teams that use auto-reply with teams that do not, so part of the gap may come from the teams themselves.
+- Riverside, podcast hosting platform (with Perfsol): designed from scratch and delivered in four months.
+- Upwork: 100% Job Success Score and more than 100 completed contracts, as of December 2026.
+
+## Experience
+
+- 2026 - present: Founder, Tracebrain
+- Mar 2026 - Sep 2026: Product Lead, AI Inbox, GigRadar
+- Oct 2025 - Mar 2026: VP of Business Development Support, AI Automation, Indeema
+- Nov 2024 - Sep 2025: Co-founder and Chief AI Officer, Upsky
+- Jan 2019 - Oct 2025: Co-founder and CTO, Perfsol
+- Oct 2017 - Dec 2020: Senior Engineer, then Technical Lead, TruClinic, InTouch Health and Teladoc Health
+- 2014 - 2018: Software Developer, then Senior Developer, Tickets Travel Network, Binary Studio and PROBEGIN
+
+## Contact and profiles
+
+- [Website](https://kolyabres.github.io/): full profile, projects and client reviews
+- [LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/): best place to make contact
+- [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi): client reviews and hiring
+- [GitHub](https://github.com/kolyabres): public code
+- [X](https://x.com/kolyabres): posts in English
+- [Telegram channel Mykol.AI](https://t.me/mykol_ai_daily): posts in Ukrainian about AI and business
