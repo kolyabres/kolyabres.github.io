@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Check that the site, llms.txt, sitemap.xml and the GitHub profile README agree."""
+import html
+import json
+import re
+import sys
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://kolyabres.github.io/"
+PROFILE = "https://raw.githubusercontent.com/kolyabres/kolyabres/main/README.md"
+PROFILE_LINK = SITE + "?utm_source=github&utm_medium=referral&utm_campaign=profile"
+
+errors = []
+
+
+def check(ok, message):
+    if not ok:
+        errors.append(message)
+
+
+def text(markup):
+    return html.unescape(re.sub(r"<[^>]+>", "", markup)).strip()
+
+
+def section(page, name):
+    return re.search(rf'<section[^>]*id="{name}".*?</section>', page, re.S)[0]
+
+
+page = (ROOT / "index.html").read_text()
+llms = (ROOT / "llms.txt").read_text()
+sitemap = (ROOT / "sitemap.xml").read_text()
+if "--local" in sys.argv:
+    profile = Path(sys.argv[sys.argv.index("--local") + 1]).read_text()
+else:
+    profile = urllib.request.urlopen(PROFILE, timeout=20).read().decode()
+
+data = json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S)[1])
+graph = {item["@type"]: item for item in data["@graph"]}
+
+# Dates
+dates = {
+    "index.html": graph["ProfilePage"]["dateModified"],
+    "llms.txt": re.search(r"Last updated: (\S+?)\.?\n", llms)[1],
+    "sitemap.xml": re.search(r"<lastmod>(.*?)</lastmod>", sitemap)[1],
+}
+check(len(set(dates.values())) == 1, f"dates differ: {dates}")
+
+# Services
+services = [text(s) for s in re.findall(r"<h3>(.*?)</h3>", section(page, "services"))]
+offers = [o["itemOffered"]["name"] for o in graph["Service"]["hasOfferCatalog"]["itemListElement"]]
+check(services == offers, f"services in JSON-LD differ: {offers}")
+for service in services:
+    check(f"- {service}:" in llms, f"llms.txt: missing service {service!r}")
+    check(f"- {service}\n" in profile, f"profile README: missing service {service!r}")
+
+# Projects and case studies
+projects = section(page, "projects")
+for article in re.findall(r"<article.*?</article>", projects, re.S):
+    name = text(re.search(r"<h3>(.*?)</h3>", article)[1])
+    link = re.search(r'href="(.*?)"', article)[1]
+    for label, target in (("llms.txt", llms), ("profile README", profile)):
+        check(name in target, f"{label}: missing project {name!r}")
+        check(link in target, f"{label}: missing link {link}")
+for name in re.findall(r"<li><h3>(.*?)</h3>", projects):
+    check(f"- {text(name)}" in llms, f"llms.txt: missing case study {text(name)!r}")
+
+# Jobs
+for dates_, job in re.findall(r'<li><p class="soft">(.*?)</p><div><h3>(.*?)</h3>', section(page, "experience")):
+    check(f"- {text(dates_).replace('–', '-')}: {text(job)}," in llms, f"llms.txt: missing job {text(dates_)} {text(job)!r}")
+
+# Questions and answers
+shown = [(text(q), text(a)) for q, a in re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", page)]
+marked = [(q["name"], q["acceptedAnswer"]["text"]) for q in graph["FAQPage"]["mainEntity"]]
+check(shown == marked, "questions in JSON-LD differ from the page")
+
+# Images
+used = {SITE + src for src in re.findall(r'<img src="(.*?)"', page)}
+listed = set(re.findall(r"<image:loc>(.*?)</image:loc>", sitemap))
+check(used == listed, f"sitemap.xml: images differ: {sorted(used ^ listed)}")
+for url in used | listed:
+    check((ROOT / url.removeprefix(SITE)).is_file(), f"missing file for {url}")
+
+# Links
+check(f'rel="canonical" href="{SITE}"' in page, "index.html: wrong canonical address")
+check(f"<loc>{SITE}</loc>" in sitemap, "sitemap.xml: wrong page address")
+check(PROFILE_LINK in profile, "profile README: missing tracked website link")
+for label, target in (("index.html", page), ("llms.txt", llms), ("sitemap.xml", sitemap)):
+    check("utm_" not in target, f"{label}: must not contain UTM parameters")
+
+if errors:
+    print("Out of sync:")
+    for error in errors:
+        print(f"- {error}")
+    sys.exit(1)
+print("In sync: site, llms.txt, sitemap.xml and profile README")
