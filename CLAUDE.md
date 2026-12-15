@@ -12,7 +12,7 @@ These describe the same facts and must change together, in the same task:
 `index.html` is the source of truth. After any change to it:
 
 - Copy changes in role, location, services, projects, jobs, results and links to `llms.txt`.
-- Copy changes in role, location, services and projects to the profile README. It is shorter and needs no job list.
+- Copy changes in role, location, services, projects and the booking link to the profile README. It is shorter and needs no job list.
 - Keep the JSON-LD equal to the visible text, including every question and answer.
 - Set the same date in `dateModified` (JSON-LD), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`).
 - List every image the page uses in `sitemap.xml`, except `og.png`.

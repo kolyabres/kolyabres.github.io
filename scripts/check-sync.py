@@ -9,8 +9,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://kolyabres.github.io/"
-PROFILE = "https://raw.githubusercontent.com/kolyabres/kolyabres/main/README.md"
+PROFILE = "https://api.github.com/repos/kolyabres/kolyabres/contents/README.md"
 PROFILE_LINK = SITE + "?utm_source=github&utm_medium=referral&utm_campaign=profile"
+BOOKING = "https://calendar.app.google/TPz4eKehrm3MokmG7"
 
 errors = []
 
@@ -34,7 +35,8 @@ sitemap = (ROOT / "sitemap.xml").read_text()
 if "--local" in sys.argv:
     profile = Path(sys.argv[sys.argv.index("--local") + 1]).read_text()
 else:
-    profile = urllib.request.urlopen(PROFILE, timeout=20).read().decode()
+    request = urllib.request.Request(PROFILE, headers={"Accept": "application/vnd.github.raw"})
+    profile = urllib.request.urlopen(request, timeout=20).read().decode()
 
 data = json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S)[1])
 graph = {item["@type"]: item for item in data["@graph"]}
@@ -85,6 +87,8 @@ for url in used | listed:
 # Links
 check(f'rel="canonical" href="{SITE}"' in page, "index.html: wrong canonical address")
 check(f"<loc>{SITE}</loc>" in sitemap, "sitemap.xml: wrong page address")
+for label, target in (("index.html", page), ("llms.txt", llms), ("profile README", profile)):
+    check(BOOKING in target, f"{label}: missing booking link")
 check(PROFILE_LINK in profile, "profile README: missing tracked website link")
 for label, target in (("index.html", page), ("llms.txt", llms), ("sitemap.xml", sitemap)):
     check("utm_" not in target, f"{label}: must not contain UTM parameters")
