@@ -18,7 +18,7 @@ Last updated: 2026-12-16.
 ## Companies and products
 
 - [Tracebrain](https://tracebrain.app/): founder, since 2026. One verified record of what a company decided, promised, paid and delivered, for people and AI agents. In alpha.
-- [Perun Dynamics](https://www.perundynamics.space/): founder. Visionary space hardware venture at prototype stage, open to funding and pilot partners. The long-term vision is a self-healing satellite thruster: when one part wears out, the rest keeps working. The first step is electronics and test equipment for electrospray thrusters.
+- [Perun Dynamics](https://www.perundynamics.space/): founder. Imagine a satellite engine that heals itself: when one part wears out, the rest keeps working. That is the long-term vision.
 - [Upsky](https://upsky.ai/): co-founder and Chief AI Officer, 2024-2025. AI sales agent for agencies on Upwork. From first code to acquisition by GigRadar in 11 months.
 - Perfsol: co-founder and CTO, 2019-2025. Software development company of about 50 people, acquired by Indeema in October 2025.
 
