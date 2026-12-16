@@ -32,6 +32,10 @@ To open a section, put its anchor after the parameters, for example `?utm_source
 
 The page has a canonical address, so search engines treat all these links as one page.
 
+## Analytics
+
+The page reports visits and clicks to the PostHog project `kolyabres.github.io` (EU servers) in cookieless mode, with session recording off. It runs only on `kolyabres.github.io`, so local previews are not counted. Cookieless tracking must stay enabled in the PostHog project settings, or PostHog discards the events.
+
 ## Files
 
 | File | Purpose |
