@@ -4,7 +4,7 @@
 
 Name variants: Mykola Breslavskyi, Nick Breslavskyi, Микола Бреславський, kolyabres.
 Languages: Ukrainian (native), English (C1), Polish. Time zone: Central European Time.
-Last updated: 2026-12-15.
+Last updated: 2026-12-16.
 
 ## Services
 
@@ -20,7 +20,7 @@ Last updated: 2026-12-15.
 - [Tracebrain](https://tracebrain.app/): founder, since 2026. One verified record of what a company decided, promised, paid and delivered, for people and AI agents. In alpha.
 - [Perun Dynamics](https://www.perundynamics.space/): founder. Space hardware venture at prototype stage, developing electronics and test equipment for electrospray satellite thrusters. The long-term goal is a self-healing thruster.
 - [Upsky](https://upsky.ai/): co-founder and Chief AI Officer, 2024-2025. AI sales agent for agencies on Upwork. From first code to acquisition by GigRadar in 11 months.
-- Perfsol: co-founder and CTO, 2019-2025. Software development company of about 50 people, acquired by [Indeema](https://indeema.com/) in October 2025.
+- Perfsol: co-founder and CTO, 2019-2025. Software development company of about 50 people, acquired by Indeema in October 2025.
 
 ## Selected results
 

@@ -61,10 +61,11 @@ for service in services:
 projects = section(page, "projects")
 for article in re.findall(r"<article.*?</article>", projects, re.S):
     name = text(re.search(r"<h3>(.*?)</h3>", article)[1])
-    link = re.search(r'href="(.*?)"', article)[1]
+    links = re.findall(r'href="(.*?)"', article)
     for label, target in (("llms.txt", llms), ("profile README", profile)):
         check(name in target, f"{label}: missing project {name!r}")
-        check(link in target, f"{label}: missing link {link}")
+        for link in links:
+            check(link in target, f"{label}: missing link {link}")
 for name in re.findall(r"<li><h3>(.*?)</h3>", projects):
     check(f"- {text(name)}" in llms, f"llms.txt: missing case study {text(name)!r}")
 
