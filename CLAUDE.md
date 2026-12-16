@@ -27,6 +27,10 @@ Before pushing, run `python3 scripts/check-sync.py`. It reads the published prof
 - Quote reviews word for word and mark cuts with "…".
 - Do not state facts that are missing from the page or not confirmed by Mykola.
 
+## Privacy page
+
+`privacy.html` must describe what the page really does. Update it in the same task when analytics settings, cookies, fonts or other outside services change. Keep the Accept and Decline buttons equal in size and style.
+
 ## Tracked links
 
 The UTM links are listed in `README.md`. Keep the canonical address, sitemap, JSON-LD and `llms.txt` free of UTM parameters. The profile README uses the GitHub profile link.

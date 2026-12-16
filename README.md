@@ -34,13 +34,14 @@ The page has a canonical address, so search engines treat all these links as one
 
 ## Analytics
 
-The page reports visits and clicks to the PostHog project `kolyabres.github.io` (EU servers) in cookieless mode, with session recording off. It runs only on `kolyabres.github.io`, so local previews are not counted. Cookieless tracking must stay enabled in the PostHog project settings, or PostHog discards the events.
+The page reports visits and clicks to the PostHog project `kolyabres.github.io` (EU servers) with session recording off. Visits are counted without cookies unless the visitor accepts them in the banner. The choice can be changed with "Cookie settings" at the bottom of the page. `privacy.html` describes all of this. The code runs only on `kolyabres.github.io`, so local previews are not counted. Cookieless tracking must stay enabled in the PostHog project settings, or PostHog discards the events.
 
 ## Files
 
 | File | Purpose |
 |---|---|
 | `index.html` | The page, its styles and its structured data |
+| `privacy.html` | Privacy page, linked from the banner and the footer |
 | `llms.txt` | Plain-text summary for AI assistants |
 | `sitemap.xml`, `robots.txt` | Search engine files |
 | `og.png` | Preview image for shared links |
