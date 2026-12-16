@@ -90,6 +90,12 @@ check(f'rel="canonical" href="{SITE}"' in page, "index.html: wrong canonical add
 check(f"<loc>{SITE}</loc>" in sitemap, "sitemap.xml: wrong page address")
 for label, target in (("index.html", page), ("llms.txt", llms), ("profile README", profile)):
     check(BOOKING in target, f"{label}: missing booking link")
+social = re.findall(r'href="(.*?)"', re.search(r'<ul id="social".*?</ul>', page, re.S)[0])
+check(set(social) == set(graph["Person"]["sameAs"]), "social links in JSON-LD differ from the footer")
+for link in social:
+    check(f"({link})" in llms, f"llms.txt: missing social link {link}")
+    if link != "https://github.com/kolyabres":
+        check(f"({link})" in profile, f"profile README: missing social link {link}")
 check(PROFILE_LINK in profile, "profile README: missing tracked website link")
 for label, target in (("index.html", page), ("llms.txt", llms), ("sitemap.xml", sitemap)):
     check("utm_" not in target, f"{label}: must not contain UTM parameters")
