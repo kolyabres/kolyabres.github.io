@@ -18,6 +18,7 @@ Use the matching link in each place, so analytics can tell where a visitor came 
 | Telegram channel | `https://kolyabres.github.io/?utm_source=telegram&utm_medium=social&utm_campaign=channel` |
 | LinkedIn profile | `https://kolyabres.github.io/?utm_source=linkedin&utm_medium=social&utm_campaign=profile` |
 | GitHub profile | `https://kolyabres.github.io/?utm_source=github&utm_medium=referral&utm_campaign=profile` |
+| Hubstaff profile | `https://kolyabres.github.io/?utm_source=hubstaff&utm_medium=referral&utm_campaign=profile` |
 
 ### Posts
 
