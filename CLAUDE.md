@@ -23,7 +23,7 @@ Before pushing, run `python3 scripts/check-sync.py`. It reads the published prof
 
 ## Translations
 
-`uk/` and `pl/` are built files, so never edit them by hand. After any change to `index.html` or `privacy.html`, add the Ukrainian and Polish texts to `translations.json` and run `python3 scripts/build-translations.py`. It stops when a text has no translation. Reviews stay in the original English. Russian browsers must always get the Polish page.
+`uk/` and `pl/` are built files, so never edit them by hand. After any change to `index.html` or `privacy.html`, add the Ukrainian and Polish texts to `translations.json` and run `python3 scripts/build-translations.py`. It stops when a text has no translation. Reviews stay in the original English. Russian browsers must always get the Ukrainian page.
 
 ## Content rules
 
