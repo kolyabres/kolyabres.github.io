@@ -12,14 +12,14 @@ It is one static page in English, Ukrainian and Polish. Every push to `main` pub
 | `/uk/` | Ukrainian |
 | `/pl/` | Polish |
 
-A script at the top of `index.html` picks the language for visitors to `/`, in this order:
+A script at the top of `index.html` picks the language on all three addresses, in this order:
 
 1. The language chosen with the EN, UA, PL switcher, kept in the browser.
 2. The main browser language: Ukrainian or Polish. Russian always gets Ukrainian.
 3. The time zone: Poland gets Polish, Ukraine gets Ukrainian. If another browser language is Ukrainian, Polish or Russian, it decides instead.
 4. English.
 
-A direct link to `/uk/` or `/pl/` stays in that language, except that Russian browsers get Ukrainian. UTM parameters and anchors are kept.
+Direct links to `/uk/` and `/pl/` follow the same order, so the visitor may land on another version. Search engine bots are not redirected, so they can index each version. UTM parameters and anchors are kept.
 
 Do not edit the files in `uk/` and `pl/`. Change `index.html` or `privacy.html`, add the translations to `translations.json`, then run:
 

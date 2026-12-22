@@ -27,8 +27,8 @@
   if(location.protocol==='file:'||document.referrer.indexOf(location.origin+'/')===0)return;
   try{saved=localStorage.getItem('lang')}catch(err){}
   if(!paths[saved])saved='';
-  // A direct link to a translation stays as it is, except for Russian
-  if(page!=='en'&&(saved||first!=='ru'))return;
+  // Search engines must reach every version, or the translations would drop out of search
+  if(/bot|crawl|spider|slurp|google-inspectiontool/i.test(navigator.userAgent))return;
   try{zone=zones[Intl.DateTimeFormat().resolvedOptions().timeZone]}catch(err){}
   // In Poland and Ukraine, a second browser language says more than the country
   if(zone)zone=list.map(function(l){return spoken[l]}).filter(Boolean)[0]||zone;
