@@ -4,7 +4,7 @@
 
 Name variants: Mykola Breslavskyi, Nick Breslavskyi, Микола Бреславський, kolyabres.
 Languages: Ukrainian (native), English (C1), Polish. Time zone: Central European Time.
-Last updated: 2026-12-16.
+Last updated: 2026-12-22.
 
 ## Services
 
@@ -42,6 +42,8 @@ Last updated: 2026-12-16.
 
 - [Book a call](https://calendar.app.google/TPz4eKehrm3MokmG7): pick a time in the calendar
 - [Website](https://kolyabres.github.io/): full profile, projects and client reviews
+- [Website in Ukrainian](https://kolyabres.github.io/uk/): the same page in Ukrainian
+- [Website in Polish](https://kolyabres.github.io/pl/): the same page in Polish
 - [LinkedIn](https://www.linkedin.com/in/mikolabreslavskiy/): send a message
 - [Upwork](https://www.upwork.com/freelancers/mykolabreslavskyi): client reviews and hiring
 - [GitHub](https://github.com/kolyabres): public code

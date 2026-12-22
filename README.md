@@ -2,7 +2,32 @@
 
 Personal website of Mykola Breslavskyi: https://kolyabres.github.io
 
-It is one static page with no build step. Every push to `main` publishes it through GitHub Pages.
+It is one static page in English, Ukrainian and Polish. Every push to `main` publishes it through GitHub Pages.
+
+## Languages
+
+| Address | Language |
+|---|---|
+| `/` | English |
+| `/uk/` | Ukrainian |
+| `/pl/` | Polish |
+
+A script at the top of `index.html` picks the language for visitors to `/`, in this order:
+
+1. The language chosen with the EN, UA, PL switcher, kept in the browser.
+2. The main browser language: Ukrainian or Polish. Russian always gets Polish.
+3. The time zone: Poland gets Polish, Ukraine gets Ukrainian. If another browser language is Ukrainian, Polish or Russian, it decides instead.
+4. English.
+
+A direct link to `/uk/` or `/pl/` stays in that language, except that Russian browsers get Polish. UTM parameters and anchors are kept.
+
+Do not edit the files in `uk/` and `pl/`. Change `index.html` or `privacy.html`, add the translations to `translations.json`, then run:
+
+```bash
+python3 scripts/build-translations.py
+```
+
+Client reviews stay in the original English.
 
 ## Tracked links
 
@@ -45,8 +70,11 @@ The page reports visits and clicks to the PostHog project `kolyabres.github.io` 
 | `privacy.html` | Privacy page, linked from the banner and the footer |
 | `llms.txt` | Plain-text summary for AI assistants |
 | `sitemap.xml`, `robots.txt` | Search engine files |
-| `og.png` | Preview image for shared links |
+| `translations.json` | Ukrainian and Polish texts |
+| `uk/`, `pl/` | Translated pages, built by the script |
+| `og.png`, `og-uk.png`, `og-pl.png` | Preview images for shared links |
 | `images/`, `mykola.jpg` | Project screenshots and portrait |
+| `scripts/build-translations.py` | Builds the translated pages |
 | `scripts/check-sync.py` | Checks that the public texts agree |
 | `CLAUDE.md` | Rules for editing, including what must stay in sync |
 

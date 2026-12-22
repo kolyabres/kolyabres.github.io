@@ -1,0 +1,620 @@
+{
+ "keep": [
+  "Abed A.",
+  "Christian M.",
+  "Christman H.",
+  "John G.",
+  "Kindness I.",
+  "Soumen D.",
+  "Vladimir C.",
+  "EN",
+  "UA",
+  "PL",
+  "X",
+  "GigRadar",
+  "GitHub",
+  "Instagram",
+  "LinkedIn",
+  "Perfsol",
+  "Perun Dynamics",
+  "Riverside",
+  "Telegram",
+  "Tracebrain",
+  "Upsky",
+  "Upwork",
+  "Fractional CTO",
+  "Tickets Travel Network, Binary Studio, PROBEGIN",
+  "TruClinic, InTouch Health, Teladoc Health",
+  "TypeScript, Node.js, NestJS, React, Next.js, Python, PHP, PostgreSQL, Snowflake, AWS, Azure, Docker, WebRTC"
+ ],
+ "texts": {
+  "Mykola Breslavskyi | Fractional CTO for AI Products": {
+   "uk": "Микола Бреславський | Fractional CTO для AI-продуктів",
+   "pl": "Mykola Breslavskyi | Fractional CTO dla produktów AI"
+  },
+  "Mykola Breslavskyi, fractional CTO for AI products": {
+   "uk": "Микола Бреславський, fractional CTO для AI-продуктів",
+   "pl": "Mykola Breslavskyi, fractional CTO dla produktów AI"
+  },
+  "Mykola Breslavskyi": {
+   "uk": "Микола Бреславський",
+   "pl": "Mykola Breslavskyi"
+  },
+  "Mykola": {
+   "uk": "Микола",
+   "pl": "Mykola"
+  },
+  "Breslavskyi": {
+   "uk": "Бреславський",
+   "pl": "Breslavskyi"
+  },
+  "Fractional CTO in Wrocław, Poland. Two software companies built and sold. I help founders with AI agents, architecture and engineering teams.": {
+   "uk": "Fractional CTO у Вроцлаві, Польща. Створив і продав дві IT-компанії. Допомагаю засновникам з AI-агентами, архітектурою та командами розробки.",
+   "pl": "Fractional CTO z Wrocławia. Zbudowałem i sprzedałem dwie firmy IT. Pomagam założycielom w obszarze agentów AI, architektury i zespołów inżynierskich."
+  },
+  "Two software companies built and sold. AI agents, architecture and engineering teams.": {
+   "uk": "Дві створені й продані IT-компанії. AI-агенти, архітектура та команди розробки.",
+   "pl": "Dwie zbudowane i sprzedane firmy IT. Agenci AI, architektura i zespoły inżynierskie."
+  },
+  "Fractional CTO and founder in Wrocław, Poland. Co-founded Perfsol, acquired by Indeema, and Upsky, acquired by GigRadar.": {
+   "uk": "Fractional CTO і засновник, живе у Вроцлаві, Польща. Співзасновник Perfsol, яку придбала Indeema, та Upsky, який придбав GigRadar.",
+   "pl": "Fractional CTO i założyciel firm z Wrocławia. Współzałożyciel Perfsol, przejętego przez Indeema, oraz Upsky, przejętego przez GigRadar."
+  },
+  "Founder of Tracebrain": {
+   "uk": "Засновник Tracebrain",
+   "pl": "Założyciel Tracebrain"
+  },
+  "Founder of Perun Dynamics": {
+   "uk": "Засновник Perun Dynamics",
+   "pl": "Założyciel Perun Dynamics"
+  },
+  "Fractional CTO services": {
+   "uk": "Послуги fractional CTO",
+   "pl": "Usługi fractional CTO"
+  },
+  "Services": {
+   "uk": "Послуги",
+   "pl": "Usługi"
+  },
+  "Europe": {
+   "uk": "Європа",
+   "pl": "Europa"
+  },
+  "United States": {
+   "uk": "США",
+   "pl": "Stany Zjednoczone"
+  },
+  "Wrocław": {
+   "uk": "Вроцлав",
+   "pl": "Wrocław"
+  },
+  "Yuriy Fedkovych Chernivtsi National University": {
+   "uk": "Чернівецький національний університет імені Юрія Федьковича",
+   "pl": "Czerniowiecki Uniwersytet Narodowy im. Jurija Fedkowycza"
+  },
+  "Kyiv-Mohyla Business School": {
+   "uk": "Києво-Могилянська бізнес-школа",
+   "pl": "Kyiv-Mohyla Business School"
+  },
+  "Main": {
+   "uk": "Головна навігація",
+   "pl": "Nawigacja główna"
+  },
+  "Language": {
+   "uk": "Мова",
+   "pl": "Język"
+  },
+  "Languages": {
+   "uk": "Мови",
+   "pl": "Języki"
+  },
+  "Projects": {
+   "uk": "Проєкти",
+   "pl": "Projekty"
+  },
+  "Reviews": {
+   "uk": "Відгуки",
+   "pl": "Opinie"
+  },
+  "Experience": {
+   "uk": "Досвід",
+   "pl": "Doświadczenie"
+  },
+  "Contact": {
+   "uk": "Контакти",
+   "pl": "Kontakt"
+  },
+  "I co-founded two software companies, and both were acquired. Now I build Tracebrain and help founders with architecture, AI agents and engineering teams. I’m based in Wrocław, Poland, and work with clients in Europe and the US.": {
+   "uk": "Я співзаснував дві IT-компанії, і обидві придбали. Зараз будую Tracebrain і допомагаю засновникам з архітектурою, AI-агентами та командами розробки. Живу у Вроцлаві, працюю з клієнтами в Європі та США.",
+   "pl": "Współzakładałem dwie firmy IT i obie zostały przejęte. Teraz buduję Tracebrain i pomagam założycielom w obszarze architektury, agentów AI i zespołów inżynierskich. Mieszkam we Wrocławiu i pracuję z klientami w Europie i USA."
+  },
+  "Book a call": {
+   "uk": "Забронювати дзвінок",
+   "pl": "Umów rozmowę"
+  },
+  "See my projects": {
+   "uk": "Переглянути проєкти",
+   "pl": "Zobacz projekty"
+  },
+  "Five out of five stars": {
+   "uk": "П’ять зірок із п’яти",
+   "pl": "Pięć gwiazdek na pięć"
+  },
+  "Portrait of Mykola Breslavskyi": {
+   "uk": "Портрет Миколи Бреславського",
+   "pl": "Mykola Breslavskyi, portret"
+  },
+  "companies co-founded and sold": {
+   "uk": "компанії співзаснував і продав",
+   "pl": "firmy współzałożone i sprzedane"
+  },
+  "years in software engineering": {
+   "uk": "років у розробці",
+   "pl": "lat w branży IT"
+  },
+  "completed contracts on Upwork": {
+   "uk": "завершених контрактів на Upwork",
+   "pl": "zakończonych kontraktów na Upwork"
+  },
+  "Job Success Score on Upwork": {
+   "uk": "Job Success Score на Upwork",
+   "pl": "Job Success Score na Upwork"
+  },
+  "Companies and products I built": {
+   "uk": "Компанії та продукти, які я створив",
+   "pl": "Firmy i produkty, które zbudowałem"
+  },
+  "An AI data layer for companies. It keeps one verified record of what was decided, promised, paid and delivered, and every fact quotes its source. People and AI agents work from the same record.": {
+   "uk": "AI-шар даних для компаній. Зберігає єдиний перевірений запис того, що вирішили, пообіцяли, оплатили й виконали, і кожен факт має цитату з джерела. Люди й AI-агенти працюють з одними й тими самими даними.",
+   "pl": "Warstwa danych AI dla firm. Przechowuje jeden zweryfikowany zapis tego, co ustalono, obiecano, opłacono i dostarczono, a każdy fakt cytuje swoje źródło. Ludzie i agenci AI korzystają z tych samych danych."
+  },
+  "Founder, since 2026. In alpha.": {
+   "uk": "Засновник, з 2026 року. Альфа-версія.",
+   "pl": "Założyciel, od 2026 roku. Wersja alfa."
+  },
+  "Visit tracebrain.app": {
+   "uk": "Перейти на tracebrain.app",
+   "pl": "Przejdź do tracebrain.app"
+  },
+  "Tracebrain website: the AI data layer for companies and enterprises": {
+   "uk": "Сайт Tracebrain: AI-шар даних для компаній і великого бізнесу",
+   "pl": "Strona Tracebrain: warstwa danych AI dla firm i dużych przedsiębiorstw"
+  },
+  "An AI sales agent for agencies on Upwork. It went from first code to acquisition by GigRadar in 11 months.": {
+   "uk": "AI-агент з продажів для агенцій на Upwork. Від першого рядка коду до придбання компанією GigRadar минуло 11 місяців.",
+   "pl": "Agent sprzedażowy AI dla agencji na Upwork. Od pierwszej linii kodu do przejęcia przez GigRadar minęło 11 miesięcy."
+  },
+  "Co-founder and Chief AI Officer, 2024–2025.": {
+   "uk": "Співзасновник і Chief AI Officer, 2024–2025.",
+   "pl": "Współzałożyciel i Chief AI Officer, 2024–2025."
+  },
+  "Visit upsky.ai": {
+   "uk": "Перейти на upsky.ai",
+   "pl": "Przejdź do upsky.ai"
+  },
+  "Upsky website: AI agent for Upwork workflows, acquired by GigRadar": {
+   "uk": "Сайт Upsky: AI-агент для роботи з Upwork, придбаний GigRadar",
+   "pl": "Strona Upsky: agent AI do pracy z Upwork, przejęty przez GigRadar"
+  },
+  "A software development company that grew to about 50 people. Acquired by Indeema in October 2025.": {
+   "uk": "Компанія з розробки програмного забезпечення, яка зросла приблизно до 50 людей. У жовтні 2025 року її придбала Indeema.",
+   "pl": "Firma tworząca oprogramowanie, która urosła do około 50 osób. Przejęta przez Indeema w październiku 2025 roku."
+  },
+  "Co-founder and CTO, 2019–2025.": {
+   "uk": "Співзасновник і CTO, 2019–2025.",
+   "pl": "Współzałożyciel i CTO, 2019–2025."
+  },
+  "Perfsol website in 2023, with the headline Tech partner who cares": {
+   "uk": "Сайт Perfsol у 2023 році із заголовком Tech partner who cares",
+   "pl": "Strona Perfsol w 2023 roku z nagłówkiem Tech partner who cares"
+  },
+  "Imagine a satellite engine that heals itself: when one part wears out, the rest keeps working. That is the long-term vision.": {
+   "uk": "Уявіть двигун супутника, який сам себе відновлює: коли одна частина зношується, решта працює далі. Це довгострокове бачення.",
+   "pl": "Wyobraź sobie silnik satelity, który sam się regeneruje: gdy jedna część się zużyje, reszta działa dalej. To wizja długoterminowa."
+  },
+  "Visit perundynamics.space": {
+   "uk": "Перейти на perundynamics.space",
+   "pl": "Przejdź do perundynamics.space"
+  },
+  "Perun Dynamics website: The reliability backbone of micropropulsion": {
+   "uk": "Сайт Perun Dynamics із заголовком The reliability backbone of micropropulsion",
+   "pl": "Strona Perun Dynamics z nagłówkiem The reliability backbone of micropropulsion"
+  },
+  "Median first reply to a client: 8 minutes with the AI auto-reply, 2 hours 17 minutes without it.": {
+   "uk": "Медіанний час першої відповіді клієнту: 8 хвилин з AI-автовідповіддю, 2 години 17 хвилин без неї.",
+   "pl": "Mediana czasu pierwszej odpowiedzi do klienta: 8 minut z automatyczną odpowiedzią AI, 2 godziny 17 minut bez niej."
+  },
+  "I led the AI inbox from the first idea to the first paying customers. Each prompt or model change is tested against replies written by people.": {
+   "uk": "Я вів AI-інбокс від першої ідеї до перших платних клієнтів. Кожну зміну промпта чи моделі перевіряють на відповідях, написаних людьми.",
+   "pl": "Prowadziłem skrzynkę AI od pierwszego pomysłu do pierwszych płacących klientów. Każda zmiana promptu lub modelu jest testowana na odpowiedziach napisanych przez ludzi."
+  },
+  "GigRadar data, 2026. It compares teams that use auto-reply with teams that don’t, so part of the gap may come from the teams themselves.": {
+   "uk": "Дані GigRadar, 2026. Порівнюються команди, які користуються автовідповіддю, і ті, що не користуються, тож частина різниці може залежати від самих команд.",
+   "pl": "Dane GigRadar, 2026. Porównano zespoły korzystające z automatycznej odpowiedzi z tymi, które z niej nie korzystają, więc część różnicy może wynikać z samych zespołów."
+  },
+  "Podcast hosting platform designed from scratch and delivered in four months.": {
+   "uk": "Платформа для хостингу подкастів, спроєктована з нуля й запущена за чотири місяці.",
+   "pl": "Platforma do hostingu podcastów zaprojektowana od zera i dostarczona w cztery miesiące."
+  },
+  "With Perfsol, I designed the architecture for publishing, media storage and listening analytics on AWS. Riverside then kept our engineers on as part of its in-house team.": {
+   "uk": "Разом із Perfsol я спроєктував на AWS архітектуру для публікації, зберігання медіа та аналітики прослуховувань. Після цього Riverside залишила наших інженерів у своїй внутрішній команді.",
+   "pl": "Wraz z Perfsol zaprojektowałem na AWS architekturę publikacji, przechowywania mediów i analityki odsłuchań. Riverside zatrzymało potem naszych inżynierów w swoim wewnętrznym zespole."
+  },
+  "Senior technical leadership without a full-time hire: strategy, roadmap and architecture decisions, explained in plain language.": {
+   "uk": "Досвідчений технічний керівник без найму на повну ставку: стратегія, план розвитку й архітектурні рішення, пояснені простою мовою.",
+   "pl": "Doświadczony lider techniczny bez zatrudniania na pełny etat: strategia, plan rozwoju i decyzje architektoniczne wyjaśnione prostym językiem."
+  },
+  "AI agents and automation": {
+   "uk": "AI-агенти й автоматизація",
+   "pl": "Agenci AI i automatyzacja"
+  },
+  "Agents that work with your own data and tools, with quality tests, cost limits and human approval where it matters.": {
+   "uk": "Агенти, які працюють з вашими даними та інструментами, з тестами якості, лімітами витрат і підтвердженням людини там, де це важливо.",
+   "pl": "Agenci pracujący na Twoich danych i narzędziach, z testami jakości, limitami kosztów i zatwierdzaniem przez człowieka tam, gdzie to ważne."
+  },
+  "Data and cloud architecture": {
+   "uk": "Архітектура даних і хмари",
+   "pl": "Architektura danych i chmury"
+  },
+  "Data warehouses, pipelines and reporting on Snowflake, Azure and AWS that stay reliable as you grow.": {
+   "uk": "Сховища даних, пайплайни та звітність на Snowflake, Azure й AWS, які лишаються надійними, коли компанія росте.",
+   "pl": "Hurtownie danych, potoki danych i raportowanie na Snowflake, Azure i AWS, które pozostają niezawodne wraz z rozwojem firmy."
+  },
+  "Engineering team leadership": {
+   "uk": "Керівництво командами розробки",
+   "pl": "Kierowanie zespołami inżynierskimi"
+  },
+  "Hiring, delivery process and mentoring, including teams that work inside a client’s own organisation.": {
+   "uk": "Найм, процес розробки й менторство, зокрема для команд, що працюють усередині компанії клієнта.",
+   "pl": "Rekrutacja, proces wytwarzania i mentoring, także w zespołach pracujących wewnątrz organizacji klienta."
+  },
+  "AI adoption": {
+   "uk": "Впровадження AI",
+   "pl": "Wdrażanie AI"
+  },
+  "A practical AI policy, staff training and an approval process for AI-generated content.": {
+   "uk": "Практична AI-політика, навчання працівників і процес погодження контенту, створеного AI.",
+   "pl": "Praktyczna polityka AI, szkolenia pracowników i proces zatwierdzania treści tworzonych przez AI."
+  },
+  "Architecture and technical review": {
+   "uk": "Аудит архітектури й технологій",
+   "pl": "Audyt architektury i technologii"
+  },
+  "An independent look at code, infrastructure and team before an investment, a rebuild or a sale.": {
+   "uk": "Незалежний погляд на код, інфраструктуру й команду перед інвестицією, переробкою продукту чи продажем.",
+   "pl": "Niezależne spojrzenie na kod, infrastrukturę i zespół przed inwestycją, przebudową lub sprzedażą."
+  },
+  "What clients say about working with me": {
+   "uk": "Що клієнти кажуть про роботу зі мною",
+   "pl": "Co klienci mówią o współpracy ze mną"
+  },
+  "AI chat setup with Supabase and Docker, 2025": {
+   "uk": "Налаштування AI-чату із Supabase та Docker, 2025",
+   "pl": "Wdrożenie czatu AI z Supabase i Docker, 2025"
+  },
+  "Enterprise data platform on Azure, 2026": {
+   "uk": "Корпоративна платформа даних на Azure, 2026",
+   "pl": "Korporacyjna platforma danych na Azure, 2026"
+  },
+  "Cloud and DevOps setup, 2024": {
+   "uk": "Налаштування хмари та DevOps, 2024",
+   "pl": "Konfiguracja chmury i DevOps, 2024"
+  },
+  "Headless website on Sanity, 2025": {
+   "uk": "Headless-сайт на Sanity, 2025",
+   "pl": "Strona headless na Sanity, 2025"
+  },
+  "Front-end development, 2023": {
+   "uk": "Фронтенд-розробка, 2023",
+   "pl": "Prace front-endowe, 2023"
+  },
+  "Architecture assessment, 2026": {
+   "uk": "Оцінка архітектури, 2026",
+   "pl": "Ocena architektury, 2026"
+  },
+  "Development team for a financial startup, 2024": {
+   "uk": "Команда розробки для фінансового стартапу, 2024",
+   "pl": "Zespół programistów dla startupu finansowego, 2024"
+  },
+  "Read all reviews on Upwork": {
+   "uk": "Усі відгуки на Upwork",
+   "pl": "Wszystkie opinie na Upwork"
+  },
+  "Professional experience": {
+   "uk": "Професійний досвід",
+   "pl": "Doświadczenie zawodowe"
+  },
+  "2026 – present": {
+   "uk": "2026 – дотепер",
+   "pl": "2026 – obecnie"
+  },
+  "Founder": {
+   "uk": "Засновник",
+   "pl": "Założyciel"
+  },
+  "Tracebrain, Wrocław": {
+   "uk": "Tracebrain, Вроцлав",
+   "pl": "Tracebrain, Wrocław"
+  },
+  "Building an AI data layer for companies, from the data pipeline to the web app and the server AI agents connect to.": {
+   "uk": "Будую AI-шар даних для компаній: від пайплайна даних до вебзастосунку й сервера, до якого підключаються AI-агенти.",
+   "pl": "Buduję warstwę danych AI dla firm: od potoku danych po aplikację webową i serwer, z którym łączą się agenci AI."
+  },
+  "Mar 2026 – Sep 2026": {
+   "uk": "Березень 2026 – вересень 2026",
+   "pl": "Marzec 2026 – wrzesień 2026"
+  },
+  "Product Lead, AI Inbox": {
+   "uk": "Product Lead, AI-інбокс",
+   "pl": "Product Lead, skrzynka AI"
+  },
+  "GigRadar, Wrocław": {
+   "uk": "GigRadar, Вроцлав",
+   "pl": "GigRadar, Wrocław"
+  },
+  "Led the AI inbox product and its engineering team after GigRadar acquired Upsky.": {
+   "uk": "Керував продуктом AI-інбокс і його командою розробки після того, як GigRadar придбав Upsky.",
+   "pl": "Prowadziłem produkt skrzynki AI i jego zespół inżynierski po przejęciu Upsky przez GigRadar."
+  },
+  "Oct 2025 – Mar 2026": {
+   "uk": "Жовтень 2025 – березень 2026",
+   "pl": "Październik 2025 – marzec 2026"
+  },
+  "VP of Business Development Support, AI Automation": {
+   "uk": "VP of Business Development Support, AI-автоматизація",
+   "pl": "VP of Business Development Support, automatyzacja AI"
+  },
+  "Indeema, Wrocław": {
+   "uk": "Indeema, Вроцлав",
+   "pl": "Indeema, Wrocław"
+  },
+  "Wrote the company AI policy in line with ISO standards, trained staff, and built an assistant that drafts responses to client requests.": {
+   "uk": "Написав AI-політику компанії відповідно до стандартів ISO, навчив працівників і створив асистента, який готує чернетки відповідей на запити клієнтів.",
+   "pl": "Opracowałem politykę AI firmy zgodnie z normami ISO, przeszkoliłem pracowników i zbudowałem asystenta, który przygotowuje szkice odpowiedzi na zapytania klientów."
+  },
+  "Nov 2024 – Sep 2025": {
+   "uk": "Листопад 2024 – вересень 2025",
+   "pl": "Listopad 2024 – wrzesień 2025"
+  },
+  "Co-founder and Chief AI Officer": {
+   "uk": "Співзасновник і Chief AI Officer",
+   "pl": "Współzałożyciel i Chief AI Officer"
+  },
+  "Upsky, London": {
+   "uk": "Upsky, Лондон",
+   "pl": "Upsky, Londyn"
+  },
+  "Built an AI sales agent for agencies on Upwork. Acquired by GigRadar.": {
+   "uk": "Створив AI-агента з продажів для агенцій на Upwork. Компанію придбав GigRadar.",
+   "pl": "Zbudowałem agenta sprzedażowego AI dla agencji na Upwork. Firmę przejął GigRadar."
+  },
+  "Jan 2019 – Oct 2025": {
+   "uk": "Січень 2019 – жовтень 2025",
+   "pl": "Styczeń 2019 – październik 2025"
+  },
+  "Co-founder and CTO": {
+   "uk": "Співзасновник і CTO",
+   "pl": "Współzałożyciel i CTO"
+  },
+  "Perfsol, Lviv": {
+   "uk": "Perfsol, Львів",
+   "pl": "Perfsol, Lwów"
+  },
+  "Grew a software agency to about 50 people, led engineering teams of about 30 and owned the technical strategy. Acquired by Indeema.": {
+   "uk": "Розвинув агенцію з розробки приблизно до 50 людей, керував командами інженерів близько 30 людей і відповідав за технічну стратегію. Компанію придбала Indeema.",
+   "pl": "Rozwinąłem agencję programistyczną do około 50 osób, kierowałem zespołami liczącymi około 30 inżynierów i odpowiadałem za strategię techniczną. Firmę przejęła Indeema."
+  },
+  "Oct 2017 – Dec 2020": {
+   "uk": "Жовтень 2017 – грудень 2020",
+   "pl": "Październik 2017 – grudzień 2020"
+  },
+  "Senior Engineer, then Technical Lead": {
+   "uk": "Старший інженер, згодом технічний лідер",
+   "pl": "Starszy inżynier, następnie lider techniczny"
+  },
+  "Built video calls between patients and doctors. Stayed through two acquisitions, first by InTouch Health and then by Teladoc.": {
+   "uk": "Створював відеозв’язок між пацієнтами й лікарями. Залишався в команді протягом двох придбань: спершу InTouch Health, потім Teladoc.",
+   "pl": "Tworzyłem rozmowy wideo między pacjentami a lekarzami. Zostałem w zespole podczas dwóch przejęć: najpierw przez InTouch Health, potem przez Teladoc."
+  },
+  "Software Developer, then Senior Developer": {
+   "uk": "Розробник, згодом старший розробник",
+   "pl": "Programista, następnie starszy programista"
+  },
+  "Flight search and airline fare rules, booking systems for travel agencies, and workforce management software.": {
+   "uk": "Пошук авіарейсів і правила тарифів авіакомпаній, системи бронювання для турагенцій та програми для управління персоналом.",
+   "pl": "Wyszukiwarka lotów i reguły taryf linii lotniczych, systemy rezerwacji dla biur podróży oraz oprogramowanie do zarządzania personelem."
+  },
+  "Education": {
+   "uk": "Освіта",
+   "pl": "Wykształcenie"
+  },
+  "MSc in Applied Mathematics, Yuriy Fedkovych Chernivtsi National University, 2012": {
+   "uk": "Магістр прикладної математики, Чернівецький національний університет імені Юрія Федьковича, 2012",
+   "pl": "Magister matematyki stosowanej, Czerniowiecki Uniwersytet Narodowy im. Jurija Fedkowycza, 2012"
+  },
+  "Management certificate, Kyiv-Mohyla Business School, 2022": {
+   "uk": "Сертифікат з менеджменту, Києво-Могилянська бізнес-школа, 2022",
+   "pl": "Certyfikat z zarządzania, Kyiv-Mohyla Business School, 2022"
+  },
+  "Technology": {
+   "uk": "Технології",
+   "pl": "Technologie"
+  },
+  "Ukrainian (native), English (C1), Polish": {
+   "uk": "Українська (рідна), англійська (C1), польська",
+   "pl": "Ukraiński (ojczysty), angielski (C1), polski"
+  },
+  "Common questions": {
+   "uk": "Поширені запитання",
+   "pl": "Częste pytania"
+  },
+  "Who is Mykola Breslavskyi?": {
+   "uk": "Хто такий Микола Бреславський?",
+   "pl": "Kim jest Mykola Breslavskyi?"
+  },
+  "Mykola (Nick) Breslavskyi is a fractional CTO and founder based in Wrocław, Poland, originally from Lviv, Ukraine. He co-founded Perfsol, acquired by Indeema in 2025, and Upsky, acquired by GigRadar. He now builds Tracebrain, an AI data layer for companies.": {
+   "uk": "Микола (Нік) Бреславський – fractional CTO і засновник, який живе у Вроцлаві, Польща, а родом зі Львова, Україна. Він співзаснував Perfsol, яку у 2025 році придбала Indeema, та Upsky, який придбав GigRadar. Зараз будує Tracebrain, AI-шар даних для компаній.",
+   "pl": "Mykola (Nick) Breslavskyi to fractional CTO i założyciel firm, mieszka we Wrocławiu, a pochodzi ze Lwowa w Ukrainie. Jest współzałożycielem Perfsol, przejętego przez Indeema w 2025 roku, oraz Upsky, przejętego przez GigRadar. Obecnie buduje Tracebrain, warstwę danych AI dla firm."
+  },
+  "What does a fractional CTO do?": {
+   "uk": "Що робить fractional CTO?",
+   "pl": "Czym zajmuje się fractional CTO?"
+  },
+  "A fractional CTO gives a company senior technical leadership for part of the week instead of a full-time hire. My work covers technical strategy, architecture decisions, hiring and leading engineers, and reviewing the cost and quality of what gets built.": {
+   "uk": "Fractional CTO – це досвідчений технічний директор, який працює з компанією частину тижня замість найму на повну ставку. Моя робота охоплює технічну стратегію, архітектурні рішення, найм інженерів і керівництво ними, а також контроль вартості та якості розробки.",
+   "pl": "Fractional CTO to doświadczony dyrektor techniczny, który pracuje z firmą przez część tygodnia zamiast na pełny etat. Moja praca obejmuje strategię techniczną, decyzje architektoniczne, rekrutację inżynierów i kierowanie nimi oraz kontrolę kosztów i jakości tego, co powstaje."
+  },
+  "When does a startup need a fractional CTO?": {
+   "uk": "Коли стартапу потрібен fractional CTO?",
+   "pl": "Kiedy startup potrzebuje fractional CTO?"
+  },
+  "Usually when nobody on the team can own technical decisions: before building a first product, when an agency or a small team needs direction, when AI has to move from a demo to daily use, or before an investment or a sale.": {
+   "uk": "Зазвичай тоді, коли в команді нікому відповідати за технічні рішення: перед створенням першого продукту, коли агенції чи невеликій команді потрібен напрям, коли AI має перейти від демо до щоденного використання, або перед інвестицією чи продажем.",
+   "pl": "Zwykle wtedy, gdy nikt w zespole nie może odpowiadać za decyzje techniczne: przed budową pierwszego produktu, gdy agencja lub mały zespół potrzebuje kierunku, gdy AI ma przejść od demo do codziennego użytku albo przed inwestycją lub sprzedażą."
+  },
+  "What kind of AI systems do you build?": {
+   "uk": "Які AI-системи ви створюєте?",
+   "pl": "Jakie systemy AI tworzysz?"
+  },
+  "AI agents that work with a company’s own data: assistants that draft replies to clients, search across documents and past work, and automated workflows. I test their answers before each change and keep a person in the approval step where mistakes are costly.": {
+   "uk": "AI-агентів, які працюють із власними даними компанії: асистентів, що готують чернетки відповідей клієнтам, пошук за документами й попередніми роботами, автоматизовані процеси. Я перевіряю їхні відповіді перед кожною зміною і залишаю підтвердження за людиною там, де помилки дорого коштують.",
+   "pl": "Agentów AI pracujących na własnych danych firmy: asystentów przygotowujących szkice odpowiedzi dla klientów, wyszukiwanie w dokumentach i wcześniejszych pracach oraz zautomatyzowane procesy. Testuję ich odpowiedzi przed każdą zmianą i zostawiam zatwierdzanie człowiekowi tam, gdzie błędy są kosztowne."
+  },
+  "Where do you work, and in which languages?": {
+   "uk": "Де ви працюєте і якими мовами?",
+   "pl": "Gdzie pracujesz i w jakich językach?"
+  },
+  "I’m in Wrocław, Poland, in the Central European time zone, and work remotely with clients in Europe and the US. I speak English, Ukrainian and Polish.": {
+   "uk": "Я живу у Вроцлаві, Польща, у центральноєвропейському часовому поясі, і працюю віддалено з клієнтами в Європі та США. Розмовляю українською, англійською та польською.",
+   "pl": "Mieszkam we Wrocławiu, w strefie czasu środkowoeuropejskiego, i pracuję zdalnie z klientami w Europie i USA. Mówię po polsku, angielsku i ukraińsku."
+  },
+  "Tell me what you are building": {
+   "uk": "Розкажіть, що ви створюєте",
+   "pl": "Opowiedz mi, co budujesz"
+  },
+  "Pick a time for a call, or message me on LinkedIn with a few lines about your product. If you prefer a contract through Upwork, you can hire me there.": {
+   "uk": "Оберіть час для дзвінка або напишіть мені в LinkedIn кілька рядків про ваш продукт. Якщо вам зручніше укласти контракт через Upwork, можете найняти мене там.",
+   "pl": "Wybierz termin rozmowy albo napisz do mnie na LinkedIn kilka zdań o swoim produkcie. Jeśli wolisz umowę przez Upwork, możesz zatrudnić mnie tam."
+  },
+  "Message me on LinkedIn": {
+   "uk": "Написати в LinkedIn",
+   "pl": "Napisz na LinkedIn"
+  },
+  "Hire me on Upwork": {
+   "uk": "Найняти на Upwork",
+   "pl": "Zatrudnij mnie na Upwork"
+  },
+  "Social profiles": {
+   "uk": "Соціальні мережі",
+   "pl": "Media społecznościowe"
+  },
+  "Telegram channel, in Ukrainian": {
+   "uk": "Telegram-канал",
+   "pl": "Kanał na Telegramie, po ukraińsku"
+  },
+  "Privacy": {
+   "uk": "Приватність",
+   "pl": "Prywatność"
+  },
+  "Cookie settings": {
+   "uk": "Налаштування cookie",
+   "pl": "Ustawienia cookie"
+  },
+  "Cookie choice": {
+   "uk": "Вибір щодо cookie",
+   "pl": "Wybór dotyczący cookie"
+  },
+  "May I use analytics cookies? They show me when a visitor comes back. If you decline, I count visits without cookies.": {
+   "uk": "Чи можна використовувати аналітичні cookie? Вони показують мені, коли відвідувач повертається. Якщо ви відмовитеся, я рахуватиму візити без cookie.",
+   "pl": "Czy mogę używać analitycznych plików cookie? Pokazują mi, kiedy odwiedzający wraca. Jeśli odmówisz, policzę wizyty bez cookie."
+  },
+  "Decline": {
+   "uk": "Відхилити",
+   "pl": "Odrzuć"
+  },
+  "Accept": {
+   "uk": "Прийняти",
+   "pl": "Akceptuj"
+  },
+  "Privacy | Mykola Breslavskyi": {
+   "uk": "Приватність | Микола Бреславський",
+   "pl": "Prywatność | Mykola Breslavskyi"
+  },
+  "What this website records about visits, and how to change your cookie choice.": {
+   "uk": "Що цей сайт записує про візити і як змінити свій вибір щодо cookie.",
+   "pl": "Co ta strona zapisuje o wizytach i jak zmienić wybór dotyczący cookie."
+  },
+  "Back to the website": {
+   "uk": "Назад на сайт",
+   "pl": "Wróć na stronę"
+  },
+  "This website belongs to Mykola Breslavskyi, based in Wrocław, Poland. I use analytics to learn which links bring visitors and which parts of the page are useful.": {
+   "uk": "Цей сайт належить Миколі Бреславському, який живе у Вроцлаві, Польща. Я використовую аналітику, щоб знати, які посилання приводять відвідувачів і які частини сторінки корисні.",
+   "pl": "Właścicielem tej strony jest Mykola Breslavskyi z Wrocławia. Używam analityki, aby wiedzieć, które linki przyprowadzają odwiedzających i które części strony są przydatne."
+  },
+  "What is recorded": {
+   "uk": "Що записується",
+   "pl": "Co jest zapisywane"
+  },
+  "Pages opened, clicks, the link or website you came from, your approximate location, and your browser and device type. Your screen is not recorded. The project is set to discard IP addresses.": {
+   "uk": "Відкриті сторінки, кліки, посилання або сайт, з якого ви прийшли, ваше приблизне місцеперебування, а також тип браузера й пристрою. Ваш екран не записується. У налаштуваннях проєкту вказано не зберігати IP-адреси.",
+   "pl": "Otwarte strony, kliknięcia, link lub strona, z której przychodzisz, Twoja przybliżona lokalizacja oraz typ przeglądarki i urządzenia. Twój ekran nie jest nagrywany. Projekt jest ustawiony tak, aby odrzucać adresy IP."
+  },
+  "The data is processed by PostHog on servers in the European Union.": {
+   "uk": "Дані обробляє PostHog на серверах у Європейському Союзі.",
+   "pl": "Dane przetwarza PostHog na serwerach w Unii Europejskiej."
+  },
+  "Cookies": {
+   "uk": "Файли cookie",
+   "pl": "Pliki cookie"
+  },
+  "If you accept, PostHog stores an identifier in your browser in a cookie and in local storage, so I can see that the same visitor came back. The cookie lasts up to one year.": {
+   "uk": "Якщо ви погодитеся, PostHog збереже у вашому браузері ідентифікатор у файлі cookie та локальному сховищі, щоб я бачив, що повернувся той самий відвідувач. Файл cookie діє до одного року.",
+   "pl": "Jeśli się zgodzisz, PostHog zapisze w Twojej przeglądarce identyfikator w pliku cookie i w pamięci lokalnej, abym widział, że wrócił ten sam odwiedzający. Plik cookie jest ważny do jednego roku."
+  },
+  "If you decline, or don’t choose, your visit is counted without cookies. If you decline, your browser keeps only that choice, so the question isn’t asked again.": {
+   "uk": "Якщо ви відмовитеся або нічого не оберете, ваш візит буде пораховано без cookie. У разі відмови браузер збереже лише цей вибір, щоб не питати знову.",
+   "pl": "Jeśli odmówisz lub nic nie wybierzesz, Twoja wizyta zostanie policzona bez cookie. W razie odmowy przeglądarka zapamięta tylko ten wybór, aby nie pytać ponownie."
+  },
+  "Change your cookie choice": {
+   "uk": "Змінити вибір щодо cookie",
+   "pl": "Zmień wybór dotyczący cookie"
+  },
+  "The website chooses English, Ukrainian or Polish from your browser language and time zone. If you pick a language yourself, your browser remembers it in local storage.": {
+   "uk": "Сайт обирає англійську, українську або польську за мовою вашого браузера та часовим поясом. Якщо ви оберете мову самі, браузер запам’ятає її в локальному сховищі.",
+   "pl": "Strona wybiera angielski, ukraiński lub polski na podstawie języka przeglądarki i strefy czasowej. Jeśli wybierzesz język samodzielnie, przeglądarka zapamięta go w pamięci lokalnej."
+  },
+  "Legal basis": {
+   "uk": "Правова підстава",
+   "pl": "Podstawa prawna"
+  },
+  "Cookies are used only with your consent, which you can withdraw at any time. Counting visits without cookies is based on my legitimate interest in understanding how the website is used.": {
+   "uk": "Файли cookie використовуються лише за вашою згодою, яку можна відкликати будь-коли. Підрахунок візитів без cookie ґрунтується на моєму законному інтересі розуміти, як користуються сайтом.",
+   "pl": "Pliki cookie są używane tylko za Twoją zgodą, którą możesz wycofać w dowolnym momencie. Liczenie wizyt bez cookie opiera się na moim prawnie uzasadnionym interesie, jakim jest zrozumienie, jak strona jest używana."
+  },
+  "Other services": {
+   "uk": "Інші сервіси",
+   "pl": "Inne usługi"
+  },
+  "The website is hosted on GitHub Pages and loads its font from Google Fonts. Both receive your IP address when the page loads. Links to the booking calendar, LinkedIn, Upwork and other websites follow the privacy rules of those websites.": {
+   "uk": "Сайт розміщено на GitHub Pages, а шрифт завантажується з Google Fonts. Обидва сервіси отримують вашу IP-адресу під час завантаження сторінки. На календар бронювання, LinkedIn, Upwork та інші сайти, на які ведуть посилання, поширюються їхні власні правила приватності.",
+   "pl": "Strona jest hostowana na GitHub Pages i pobiera czcionkę z Google Fonts. Oba serwisy otrzymują Twój adres IP podczas ładowania strony. Kalendarz rezerwacji, LinkedIn, Upwork i inne strony, do których prowadzą linki, mają własne zasady prywatności."
+  },
+  "Your rights": {
+   "uk": "Ваші права",
+   "pl": "Twoje prawa"
+  },
+  "You can ask to see or delete data about you, or object to its use.": {
+   "uk": "Ви можете попросити показати або видалити дані про вас чи заперечити проти їх використання.",
+   "pl": "Możesz poprosić o wgląd w dane o Tobie lub ich usunięcie albo sprzeciwić się ich użyciu."
+  },
+  ". You can also complain to your data protection authority. In Poland this is UODO.": {
+   "uk": ". Ви також можете поскаржитися до органу із захисту даних. У Польщі це UODO.",
+   "pl": ". Możesz też złożyć skargę do organu ochrony danych. W Polsce jest to UODO."
+  },
+  "Last updated: 22 December 2026.": {
+   "uk": "Оновлено: 22 грудня 2026 року.",
+   "pl": "Ostatnia aktualizacja: 22 grudnia 2026."
+  }
+ }
+}

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+// Language: the visitor's own choice, then the browser language, then the time zone. Russian always gets Polish.
+(function(){
+  var page=document.documentElement.lang,saved,zone;
+  var paths={en:'/',uk:'/uk/',pl:'/pl/'};
+  var zones={'Europe/Warsaw':'pl','Europe/Kyiv':'uk','Europe/Kiev':'uk','Europe/Uzhgorod':'uk','Europe/Zaporozhye':'uk','Europe/Simferopol':'uk'};
+  var spoken={uk:'uk',pl:'pl',ru:'pl'};
+  var list=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(l){return l.toLowerCase().split('-')[0]});
+  var first=list[0];
+  document.addEventListener('click',function(e){
+    var link=e.target.closest&&e.target.closest('[data-lang]');
+    if(!link)return;
+    try{localStorage.setItem('lang',link.dataset.lang)}catch(err){}
+    if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();location.href=paths[link.dataset.lang]+location.search+location.hash}
+  });
+  // The redirect hides the website the visitor came from, so it is passed along and removed from the address here
+  var query=new URLSearchParams(location.search);
+  if(query.has('from')){
+    window.cameFrom=query.get('from');query.delete('from');
+    history.replaceState(null,'',location.pathname+(query.toString()?'?'+query:'')+location.hash);
+  }
+  if(location.protocol==='file:'||document.referrer.indexOf(location.origin+'/')===0)return;
+  try{saved=localStorage.getItem('lang')}catch(err){}
+  if(!paths[saved])saved='';
+  // A direct link to a translation stays as it is, except for Russian
+  if(page!=='en'&&(saved||first!=='ru'))return;
+  try{zone=zones[Intl.DateTimeFormat().resolvedOptions().timeZone]}catch(err){}
+  // In Poland and Ukraine, a second browser language says more than the country
+  if(zone)zone=list.map(function(l){return spoken[l]}).filter(Boolean)[0]||zone;
+  var want=saved||spoken[first]||zone||'en';
+  if(want===page)return;
+  if(document.referrer)query.set('from',document.referrer);
+  window.leaving=true;
+  location.replace(paths[want]+(query.toString()?'?'+query:'')+location.hash);
+})();
+</script>
+<title>Микола Бреславський | Fractional CTO для AI-продуктів</title>
+<meta name="description" content="Fractional CTO у Вроцлаві, Польща. Створив і продав дві IT-компанії. Допомагаю засновникам з AI-агентами, архітектурою та командами розробки.">
+<meta name="author" content="Микола Бреславський">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://kolyabres.github.io/uk/">
+<link rel="alternate" hreflang="en" href="https://kolyabres.github.io/">
+<link rel="alternate" hreflang="uk" href="https://kolyabres.github.io/uk/">
+<link rel="alternate" hreflang="pl" href="https://kolyabres.github.io/pl/">
+<link rel="alternate" hreflang="x-default" href="https://kolyabres.github.io/">
+<link rel="alternate" type="text/plain" title="Summary for AI assistants" href="/llms.txt">
+<link rel="me" href="https://github.com/kolyabres">
+<link rel="me" href="https://www.linkedin.com/in/mikolabreslavskiy/">
+<link rel="me" href="https://x.com/kolyabres">
+<link rel="me" href="https://www.instagram.com/kolyabres/">
+<link rel="me" href="https://t.me/kolyabres">
+<meta property="og:type" content="profile">
+<meta property="profile:first_name" content="Микола">
+<meta property="profile:last_name" content="Бреславський">
+<meta property="og:site_name" content="Микола Бреславський">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Микола Бреславський, fractional CTO для AI-продуктів">
+<meta property="og:description" content="Дві створені й продані IT-компанії. AI-агенти, архітектура та команди розробки.">
+<meta property="og:url" content="https://kolyabres.github.io/uk/">
+<meta property="og:image" content="https://kolyabres.github.io/og-uk.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Микола Бреславський, fractional CTO для AI-продуктів">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@kolyabres">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type": "WebSite", "@id": "https://kolyabres.github.io/#website", "url": "https://kolyabres.github.io/", "name": "Микола Бреславський", "inLanguage": "en", "publisher": {"@id": "https://kolyabres.github.io/#person"}},
+{"@type": "ProfilePage", "@id": "https://kolyabres.github.io/uk/#page", "url": "https://kolyabres.github.io/uk/", "name": "Микола Бреславський, fractional CTO для AI-продуктів", "isPartOf": {"@id": "https://kolyabres.github.io/#website"}, "mainEntity": {"@id": "https://kolyabres.github.io/#person"}, "inLanguage": "uk", "dateModified": "2026-12-22"},
+{"@type": "Person", "@id": "https://kolyabres.github.io/#person", "name": "Микола Бреславський", "givenName": "Mykola", "familyName": "Breslavskyi", "alternateName": ["Nick Breslavskyi", "Микола Бреславський"], "url": "https://kolyabres.github.io/", "image": "https://kolyabres.github.io/mykola.jpg", "jobTitle": ["Fractional CTO", "Засновник Tracebrain", "Засновник Perun Dynamics"], "description": "Fractional CTO і засновник, живе у Вроцлаві, Польща. Співзасновник Perfsol, яку придбала Indeema, та Upsky, який придбав GigRadar.", "address": {"@type": "PostalAddress", "addressLocality": "Вроцлав", "addressCountry": "PL"}, "worksFor": [{"@type": "Organization", "name": "Tracebrain", "url": "https://tracebrain.app/", "founder": {"@id": "https://kolyabres.github.io/#person"}}, {"@type": "Organization", "name": "Perun Dynamics", "url": "https://www.perundynamics.space/", "founder": {"@id": "https://kolyabres.github.io/#person"}}], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Чернівецький національний університет імені Юрія Федьковича"}, {"@type": "EducationalOrganization", "name": "Києво-Могилянська бізнес-школа"}], "knowsLanguage": ["uk", "en", "pl"], "knowsAbout": ["Fractional CTO", "AI agents", "Retrieval-augmented generation", "Software architecture", "Data architecture", "Engineering management", "Model Context Protocol", "Startup acquisitions"], "sameAs": ["https://github.com/kolyabres", "https://www.linkedin.com/in/mikolabreslavskiy/", "https://x.com/kolyabres", "https://www.instagram.com/kolyabres/", "https://t.me/kolyabres", "https://www.upwork.com/freelancers/mykolabreslavskyi", "https://t.me/mykol_ai_daily"]},
+{"@type": "Service", "@id": "https://kolyabres.github.io/#service", "name": "Послуги fractional CTO", "serviceType": "Fractional CTO", "provider": {"@id": "https://kolyabres.github.io/#person"}, "areaServed": ["Європа", "США"], "potentialAction": {"@type": "ReserveAction", "name": "Забронювати дзвінок", "target": "https://calendar.app.google/TPz4eKehrm3MokmG7"}, "url": "https://kolyabres.github.io/uk/#services", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Послуги", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fractional CTO"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI-агенти й автоматизація"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Архітектура даних і хмари"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Керівництво командами розробки"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Впровадження AI"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Аудит архітектури й технологій"}}]}},
+{"@type": "FAQPage", "@id": "https://kolyabres.github.io/uk/#faq", "mainEntity": [{"@type": "Question", "name": "Хто такий Микола Бреславський?", "acceptedAnswer": {"@type": "Answer", "text": "Микола (Нік) Бреславський – fractional CTO і засновник, який живе у Вроцлаві, Польща, а родом зі Львова, Україна. Він співзаснував Perfsol, яку у 2025 році придбала Indeema, та Upsky, який придбав GigRadar. Зараз будує Tracebrain, AI-шар даних для компаній."}}, {"@type": "Question", "name": "Що робить fractional CTO?", "acceptedAnswer": {"@type": "Answer", "text": "Fractional CTO – це досвідчений технічний директор, який працює з компанією частину тижня замість найму на повну ставку. Моя робота охоплює технічну стратегію, архітектурні рішення, найм інженерів і керівництво ними, а також контроль вартості та якості розробки."}}, {"@type": "Question", "name": "Коли стартапу потрібен fractional CTO?", "acceptedAnswer": {"@type": "Answer", "text": "Зазвичай тоді, коли в команді нікому відповідати за технічні рішення: перед створенням першого продукту, коли агенції чи невеликій команді потрібен напрям, коли AI має перейти від демо до щоденного використання, або перед інвестицією чи продажем."}}, {"@type": "Question", "name": "Які AI-системи ви створюєте?", "acceptedAnswer": {"@type": "Answer", "text": "AI-агентів, які працюють із власними даними компанії: асистентів, що готують чернетки відповідей клієнтам, пошук за документами й попередніми роботами, автоматизовані процеси. Я перевіряю їхні відповіді перед кожною зміною і залишаю підтвердження за людиною там, де помилки дорого коштують."}}, {"@type": "Question", "name": "Де ви працюєте і якими мовами?", "acceptedAnswer": {"@type": "Answer", "text": "Я живу у Вроцлаві, Польща, у центральноєвропейському часовому поясі, і працюю віддалено з клієнтами в Європі та США. Розмовляю українською, англійською та польською."}}]}
+]}
+</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#fff,#101114);
+  --panel:light-dark(#f3f4f6,#1a1c21);
+  --ink:light-dark(#101114,#f4f5f7);
+  --soft:light-dark(#565b66,#a6acb8);
+  --line:light-dark(#e1e3e8,#2c2f37);
+  --blue:light-dark(#1d48e0,#8fa8ff);
+  --r:20px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Geist,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.03;font-weight:600;letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+h3{font-size:21px;line-height:1.3;font-weight:600;letter-spacing:-.015em}
+a{color:var(--blue);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.soft{color:var(--soft)}
+.in{max-width:1200px;margin-inline:auto;padding-inline:24px}
+section{padding-block:clamp(56px,7.5vw,104px)}
+.head{margin-bottom:clamp(28px,4vw,48px)}
+.head p{margin-top:14px;max-width:60ch;color:var(--soft);font-size:18px}
+
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:68px}
+header a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header a:hover{text-decoration:underline}
+header .me{font-weight:600}
+nav{display:flex;align-items:center;gap:28px;font-size:16px}
+header nav{margin-left:auto}
+.langs{display:flex;gap:4px;font-size:15px}
+.langs a{justify-content:center;min-width:32px;color:var(--soft)}
+.langs [aria-current]{color:var(--ink);font-weight:600}
+nav .cta{background:var(--ink);color:var(--bg);padding:0 18px;border-radius:999px;font-weight:500}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(36px,6vw,88px);align-items:center;padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px)}
+.top img{border-radius:var(--r);width:100%}
+.top .text{margin-top:24px;max-width:52ch;font-size:19px;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:500;font-size:17px;text-decoration:none;background:var(--panel);color:var(--ink)}
+.btn.full{background:light-dark(#1d48e0,#3b63f3);color:#fff}
+.btn:hover{text-decoration:underline}
+
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:32px;border-block:1px solid var(--line)}
+.nums div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.nums dd{font-size:clamp(32px,3.8vw,48px);font-weight:600;line-height:1.1;letter-spacing:-.04em}
+.nums dt{color:var(--soft);font-size:16px;line-height:1.4;margin-top:6px}
+
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.project{border-radius:var(--r);overflow:hidden;background:var(--c);color:#101114;display:flex;flex-direction:column}
+.project .say{padding:clamp(24px,3vw,40px)}
+.project h3{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.03em}
+.project p{margin-top:10px;max-width:56ch}
+.project a{color:inherit;font-weight:500;display:inline-flex;min-height:44px;align-items:center;margin-top:8px}
+.project .shot{margin:auto 0 0 clamp(24px,3vw,40px);border-radius:14px 0 0 0;overflow:hidden;border:1px solid rgb(16 17 20/.14);border-width:1px 0 0 1px}
+.project .shot img{width:100%}
+.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}
+.wide .say{align-self:center}
+.wide .shot{margin:clamp(24px,3vw,40px) 0 0}
+.project.dark{color:#f4f5f7}
+.dark .shot{border-color:rgb(255 255 255/.2)}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.cases li{background:var(--panel);border-radius:var(--r);padding:clamp(24px,3vw,40px)}
+.cases .out{font-size:clamp(21px,2.1vw,26px);line-height:1.28;font-weight:500;letter-spacing:-.02em;margin-top:12px}
+.cases p{margin-top:14px}
+small{display:block;font-size:15px;line-height:1.5;color:var(--soft);margin-top:14px}
+
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 48px}
+.services p{margin-top:8px;color:var(--soft)}
+
+.reviews{background:var(--panel)}
+.stars{color:light-dark(#c77700,#ffb938);letter-spacing:.12em;font-size:18px;line-height:1}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.quotes figure{background:light-dark(#fff,#24272e);border-radius:var(--r);padding:clamp(24px,2.4vw,32px);display:flex;flex-direction:column;align-items:flex-start}
+.quotes blockquote{margin-block:16px 24px;font-size:18px;line-height:1.5}
+.quotes mark{background:none;color:inherit;font-weight:600}
+.quotes figcaption{margin-top:auto;font-size:16px;line-height:1.45;color:var(--soft)}
+.quotes b{display:block;font-weight:600;color:var(--ink)}
+.quotes .wide{grid-column:span 2;display:flex}
+.quotes .wide blockquote{font-size:clamp(20px,2.1vw,26px);line-height:1.38;letter-spacing:-.015em}
+.quotes .blue{background:light-dark(#1d48e0,#2346c7);color:#fff}
+.blue .stars{color:#ffd166}
+.quotes .blue figcaption,.quotes .blue b{color:#fff}
+.reviews .btn:not(.full){background:light-dark(#fff,#24272e)}
+.proof{margin-top:28px;font-size:16px;color:var(--soft)}
+.proof q{quotes:none}
+.proof .stars{margin-right:8px}
+
+.cv>li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,6fr);gap:4px 40px;padding-block:24px;border-top:1px solid var(--line)}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 40px;padding-top:36px;border-top:1px solid var(--line)}
+.more p{margin-top:8px;color:var(--soft)}
+
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px 48px;padding-top:0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:600;font-size:19px;line-height:1.35;padding-block:20px;letter-spacing:-.01em}
+.faq details p{padding-bottom:24px;max-width:62ch;color:var(--soft)}
+
+.end{background:light-dark(#1d48e0,#2346c7);color:#fff}
+.end p{margin-top:16px;max-width:50ch;font-size:19px}
+.end .btn{background:#fff;color:#101114}
+.end .btn+.btn{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.end a:focus-visible{outline-color:#fff}
+.foot{padding-block:40px}
+.foot .in{display:grid;gap:20px}
+.foot ul{display:flex;flex-wrap:wrap;gap:0 28px}
+.foot li a,.foot li button{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}
+.foot li button{padding:0;border:0;background:none;font:inherit;cursor:pointer}
+.foot li a:hover,.foot li button:hover{text-decoration:underline}
+.foot .legal{padding-top:16px;border-top:1px solid var(--line);font-size:16px}
+.foot .legal a,.foot .legal button{color:var(--soft)}
+[hidden]{display:none!important}
+.cookies{position:fixed;z-index:10;left:16px;right:16px;bottom:16px;max-width:460px;padding:20px;border-radius:var(--r);background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 40px rgb(0 0 0/.18)}
+.cookies p{font-size:16px;line-height:1.5}
+.cookies div{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.cookies button{min-height:46px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font:500 16px/1 Geist,"Helvetica Neue",Arial,sans-serif;cursor:pointer}
+
+@media(max-width:960px){nav a:not(.cta){display:none}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.quotes{grid-template-columns:repeat(2,minmax(0,1fr))}.quotes .mid{grid-column:span 2}.wide{grid-template-columns:minmax(0,1fr)}.wide .shot{margin:0 0 0 clamp(24px,3vw,40px)}}
+@media(max-width:820px){
+  .top{grid-template-columns:minmax(0,1fr)}
+  .top img{width:220px;order:-1}
+  .cv>li,.faq,.more{grid-template-columns:minmax(0,1fr)}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  body{font-size:16px}
+  nav{display:none!important}
+  .in{padding-inline:20px}
+  .projects,.cases,.services{grid-template-columns:minmax(0,1fr)}
+  .services{gap:28px}
+  .quotes{grid-template-columns:minmax(0,1fr)}.quotes .wide,.quotes .mid{grid-column:auto}
+  .top .text,.end p,.head p{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script>
+if(location.hostname==='kolyabres.github.io'&&!window.leaving){
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_ohm9mQbkAADxwZoUMxhL3rzpXLAdSFck23wevWeHXNNw',{api_host:'https://eu.i.posthog.com',defaults:'2026-08-30',cookieless_mode:'on_reject',opt_out_capturing_by_default:true,disable_session_recording:true,disable_surveys:true,before_send:function(event){
+  if(event&&window.cameFrom)try{event.properties.$referrer=window.cameFrom;event.properties.$referring_domain=new URL(window.cameFrom).host}catch(err){}
+  return event;
+},loaded:function(ph){
+  function ready(){
+    var box=document.getElementById('cookies'),open=document.getElementById('cookie-settings');
+    function show(focus){box.hidden=false;if(focus)box.querySelector('button').focus()}
+    function choose(yes){if(yes)ph.opt_in_capturing();else ph.opt_out_capturing();box.hidden=true}
+    document.getElementById('cookies-yes').onclick=function(){choose(true)};
+    document.getElementById('cookies-no').onclick=function(){choose(false)};
+    open.onclick=function(){show(true)};
+    open.hidden=false;
+    if(location.hash==='#cookie-settings')show(true);
+    else if(ph.get_explicit_consent_status()==='pending')show(false);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+}});
+}
+</script>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="me" href="#top">Микола Бреславський</a>
+  <nav aria-label="Головна навігація"><a href="#projects">Проєкти</a><a href="#services">Послуги</a><a href="#reviews">Відгуки</a><a href="#experience">Досвід</a><a class="cta" href="#contact">Контакти</a></nav>
+  <ul class="langs" aria-label="Мова"><li><a href="/" lang="en" hreflang="en" data-lang="en" title="English">EN</a></li><li><a href="/uk/" lang="uk" hreflang="uk" data-lang="uk" aria-current="true" title="Українська">UA</a></li><li><a href="/pl/" lang="pl" hreflang="pl" data-lang="pl" title="Polski">PL</a></li></ul>
+</div></header>
+
+<main id="top">
+<div class="in">
+  <div class="top">
+    <div>
+      <h1>Микола Бреславський, fractional CTO для AI-продуктів</h1>
+      <p class="text">Я співзаснував дві IT-компанії, і обидві придбали. Зараз будую Tracebrain і допомагаю засновникам з архітектурою, AI-агентами та командами розробки. Живу у Вроцлаві, працюю з клієнтами в Європі та США.</p>
+      <div class="go"><a class="btn full" href="https://calendar.app.google/TPz4eKehrm3MokmG7">Забронювати дзвінок</a><a class="btn" href="#projects">Переглянути проєкти</a></div>
+      <p class="proof"><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><q lang="en">“… they would be the first I called.”</q> Christian M.</p>
+    </div>
+    <img src="/mykola.jpg" alt="Портрет Миколи Бреславського" width="800" height="1000" fetchpriority="high">
+  </div>
+  <dl class="nums">
+    <div><dt>компанії співзаснував і продав</dt><dd>2</dd></div>
+    <div><dt>років у розробці</dt><dd>12</dd></div>
+    <div><dt>завершених контрактів на Upwork</dt><dd>100+</dd></div>
+    <div><dt>Job Success Score на Upwork</dt><dd>100%</dd></div>
+  </dl>
+</div>
+
+<section id="projects"><div class="in">
+  <div class="head"><h2>Компанії та продукти, які я створив</h2></div>
+  <div class="projects">
+    <article class="project wide" style="--c:#dfe7ff">
+      <div class="say"><h3>Tracebrain</h3><p>AI-шар даних для компаній. Зберігає єдиний перевірений запис того, що вирішили, пообіцяли, оплатили й виконали, і кожен факт має цитату з джерела. Люди й AI-агенти працюють з одними й тими самими даними.</p><p>Засновник, з 2026 року. Альфа-версія.</p><a href="https://tracebrain.app/">Перейти на tracebrain.app</a></div>
+      <div class="shot"><img src="/images/tracebrain.jpg" alt="Сайт Tracebrain: AI-шар даних для компаній і великого бізнесу" width="1600" height="1000" loading="lazy"></div>
+    </article>
+    <article class="project" style="--c:#cfe9fa">
+      <div class="say"><h3>Upsky</h3><p>AI-агент з продажів для агенцій на Upwork. Від першого рядка коду до придбання компанією GigRadar минуло 11 місяців.</p><p>Співзасновник і Chief AI Officer, 2024–2025.</p><a href="https://upsky.ai/">Перейти на upsky.ai</a></div>
+      <div class="shot"><img src="/images/upsky.jpg" alt="Сайт Upsky: AI-агент для роботи з Upwork, придбаний GigRadar" width="1600" height="1000" loading="lazy"></div>
+    </article>
+    <article class="project" style="--c:#fff3a3">
+      <div class="say"><h3>Perfsol</h3><p>Компанія з розробки програмного забезпечення, яка зросла приблизно до 50 людей. У жовтні 2025 року її придбала Indeema.</p><p>Співзасновник і CTO, 2019–2025.</p></div>
+      <div class="shot"><img src="/images/perfsol.jpg" alt="Сайт Perfsol у 2023 році із заголовком Tech partner who cares" width="1600" height="1000" loading="lazy"></div>
+    </article>
+    <article class="project wide dark" style="--c:#0f1a24">
+      <div class="say"><h3>Perun Dynamics</h3><p>Уявіть двигун супутника, який сам себе відновлює: коли одна частина зношується, решта працює далі. Це довгострокове бачення.</p><a href="https://www.perundynamics.space/">Перейти на perundynamics.space</a></div>
+      <div class="shot"><img src="/images/perun-dynamics.jpg" alt="Сайт Perun Dynamics із заголовком The reliability backbone of micropropulsion" width="1600" height="1000" loading="lazy"></div>
+    </article>
+  </div>
+  <ul class="cases">
+    <li><h3>GigRadar</h3><p class="out">Медіанний час першої відповіді клієнту: 8 хвилин з AI-автовідповіддю, 2 години 17 хвилин без неї.</p><p>Я вів AI-інбокс від першої ідеї до перших платних клієнтів. Кожну зміну промпта чи моделі перевіряють на відповідях, написаних людьми.</p><small>Дані GigRadar, 2026. Порівнюються команди, які користуються автовідповіддю, і ті, що не користуються, тож частина різниці може залежати від самих команд.</small></li>
+    <li><h3>Riverside</h3><p class="out">Платформа для хостингу подкастів, спроєктована з нуля й запущена за чотири місяці.</p><p>Разом із Perfsol я спроєктував на AWS архітектуру для публікації, зберігання медіа та аналітики прослуховувань. Після цього Riverside залишила наших інженерів у своїй внутрішній команді.</p></li>
+  </ul>
+</div></section>
+
+<section id="services" style="padding-top:0"><div class="in">
+  <div class="head"><h2>Послуги</h2></div>
+  <ul class="services">
+    <li><h3>Fractional CTO</h3><p>Досвідчений технічний керівник без найму на повну ставку: стратегія, план розвитку й архітектурні рішення, пояснені простою мовою.</p></li>
+    <li><h3>AI-агенти й автоматизація</h3><p>Агенти, які працюють з вашими даними та інструментами, з тестами якості, лімітами витрат і підтвердженням людини там, де це важливо.</p></li>
+    <li><h3>Архітектура даних і хмари</h3><p>Сховища даних, пайплайни та звітність на Snowflake, Azure й AWS, які лишаються надійними, коли компанія росте.</p></li>
+    <li><h3>Керівництво командами розробки</h3><p>Найм, процес розробки й менторство, зокрема для команд, що працюють усередині компанії клієнта.</p></li>
+    <li><h3>Впровадження AI</h3><p>Практична AI-політика, навчання працівників і процес погодження контенту, створеного AI.</p></li>
+    <li><h3>Аудит архітектури й технологій</h3><p>Незалежний погляд на код, інфраструктуру й команду перед інвестицією, переробкою продукту чи продажем.</p></li>
+  </ul>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="in">
+  <div class="head"><h2>Що клієнти кажуть про роботу зі мною</h2></div>
+  <div class="quotes">
+    <figure class="wide blue"><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“You’re not only competent on paper, but also extremely capable in real-life situations, which makes all the difference. … It’s a huge relief to work with someone who doesn’t just wait for tasks, but <mark>actually thinks along and pushes things forward</mark>.”</blockquote><figcaption><b>Kindness I.</b>Налаштування AI-чату із Supabase та Docker, 2025</figcaption></figure>
+    <figure><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“Communication was clear, and his work showed <mark>strong Azure data engineering expertise</mark>.”</blockquote><figcaption><b>Vladimir C.</b>Корпоративна платформа даних на Azure, 2026</figcaption></figure>
+    <figure><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“The guys from Perfsol have helped to take <mark>our AWS Cloud Architecture and DevOps to the next level</mark>. Working with them is a pleasure.”</blockquote><figcaption><b>Soumen D.</b>Налаштування хмари та DevOps, 2024</figcaption></figure>
+    <figure><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“<mark>I’d highly recommend Nick (Mykola).</mark> He was great to work with and was always responsive, professional, reliable and had a great handle on the technology.”</blockquote><figcaption><b>Christman H.</b>Headless-сайт на Sanity, 2025</figcaption></figure>
+    <figure><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“<mark>Mykola is extremely skilled</mark> … He is easy to communicate with and a pleasure to work with.”</blockquote><figcaption><b>John G.</b>Фронтенд-розробка, 2023</figcaption></figure>
+    <figure class="mid"><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“Mykola provided <mark>a thoughtful preliminary assessment</mark> and shared useful technical insights. I appreciated his professionalism and communication.”</blockquote><figcaption><b>Abed A.</b>Оцінка архітектури, 2026</figcaption></figure>
+    <figure class="wide"><span class="stars" role="img" aria-label="П’ять зірок із п’яти">★★★★★</span><blockquote lang="en">“For the last 3 years I have been working with Mykola and Perfsol. … It has always been easy and a pleasure to work with Perfsol, and should we again be in need of development work, <mark>they would be the first I called</mark>.”</blockquote><figcaption><b>Christian M.</b>Команда розробки для фінансового стартапу, 2024</figcaption></figure>
+  </div>
+  <div class="go"><a class="btn full" href="https://calendar.app.google/TPz4eKehrm3MokmG7">Забронювати дзвінок</a><a class="btn" href="https://www.upwork.com/freelancers/mykolabreslavskyi">Усі відгуки на Upwork</a></div>
+</div></section>
+
+<section id="experience"><div class="in">
+  <div class="head"><h2>Професійний досвід</h2></div>
+  <ol class="cv">
+    <li><p class="soft">2026 – дотепер</p><div><h3>Засновник</h3><p class="soft">Tracebrain, Вроцлав</p></div><p>Будую AI-шар даних для компаній: від пайплайна даних до вебзастосунку й сервера, до якого підключаються AI-агенти.</p></li>
+    <li><p class="soft">Березень 2026 – вересень 2026</p><div><h3>Product Lead, AI-інбокс</h3><p class="soft">GigRadar, Вроцлав</p></div><p>Керував продуктом AI-інбокс і його командою розробки після того, як GigRadar придбав Upsky.</p></li>
+    <li><p class="soft">Жовтень 2025 – березень 2026</p><div><h3>VP of Business Development Support, AI-автоматизація</h3><p class="soft">Indeema, Вроцлав</p></div><p>Написав AI-політику компанії відповідно до стандартів ISO, навчив працівників і створив асистента, який готує чернетки відповідей на запити клієнтів.</p></li>
+    <li><p class="soft">Листопад 2024 – вересень 2025</p><div><h3>Співзасновник і Chief AI Officer</h3><p class="soft">Upsky, Лондон</p></div><p>Створив AI-агента з продажів для агенцій на Upwork. Компанію придбав GigRadar.</p></li>
+    <li><p class="soft">Січень 2019 – жовтень 2025</p><div><h3>Співзасновник і CTO</h3><p class="soft">Perfsol, Львів</p></div><p>Розвинув агенцію з розробки приблизно до 50 людей, керував командами інженерів близько 30 людей і відповідав за технічну стратегію. Компанію придбала Indeema.</p></li>
+    <li><p class="soft">Жовтень 2017 – грудень 2020</p><div><h3>Старший інженер, згодом технічний лідер</h3><p class="soft">TruClinic, InTouch Health, Teladoc Health</p></div><p>Створював відеозв’язок між пацієнтами й лікарями. Залишався в команді протягом двох придбань: спершу InTouch Health, потім Teladoc.</p></li>
+    <li><p class="soft">2014 – 2018</p><div><h3>Розробник, згодом старший розробник</h3><p class="soft">Tickets Travel Network, Binary Studio, PROBEGIN</p></div><p>Пошук авіарейсів і правила тарифів авіакомпаній, системи бронювання для турагенцій та програми для управління персоналом.</p></li>
+  </ol>
+  <div class="more">
+    <div><h3>Освіта</h3><p>Магістр прикладної математики, Чернівецький національний університет імені Юрія Федьковича, 2012</p><p>Сертифікат з менеджменту, Києво-Могилянська бізнес-школа, 2022</p></div>
+    <div><h3>Технології</h3><p>TypeScript, Node.js, NestJS, React, Next.js, Python, PHP, PostgreSQL, Snowflake, AWS, Azure, Docker, WebRTC</p></div>
+    <div><h3>Мови</h3><p>Українська (рідна), англійська (C1), польська</p></div>
+  </div>
+</div></section>
+
+<section class="in faq" id="faq">
+  <h2>Поширені запитання</h2>
+  <div>
+    <details open><summary>Хто такий Микола Бреславський?</summary><p>Микола (Нік) Бреславський – fractional CTO і засновник, який живе у Вроцлаві, Польща, а родом зі Львова, Україна. Він співзаснував Perfsol, яку у 2025 році придбала Indeema, та Upsky, який придбав GigRadar. Зараз будує Tracebrain, AI-шар даних для компаній.</p></details>
+    <details><summary>Що робить fractional CTO?</summary><p>Fractional CTO – це досвідчений технічний директор, який працює з компанією частину тижня замість найму на повну ставку. Моя робота охоплює технічну стратегію, архітектурні рішення, найм інженерів і керівництво ними, а також контроль вартості та якості розробки.</p></details>
+    <details><summary>Коли стартапу потрібен fractional CTO?</summary><p>Зазвичай тоді, коли в команді нікому відповідати за технічні рішення: перед створенням першого продукту, коли агенції чи невеликій команді потрібен напрям, коли AI має перейти від демо до щоденного використання, або перед інвестицією чи продажем.</p></details>
+    <details><summary>Які AI-системи ви створюєте?</summary><p>AI-агентів, які працюють із власними даними компанії: асистентів, що готують чернетки відповідей клієнтам, пошук за документами й попередніми роботами, автоматизовані процеси. Я перевіряю їхні відповіді перед кожною зміною і залишаю підтвердження за людиною там, де помилки дорого коштують.</p></details>
+    <details><summary>Де ви працюєте і якими мовами?</summary><p>Я живу у Вроцлаві, Польща, у центральноєвропейському часовому поясі, і працюю віддалено з клієнтами в Європі та США. Розмовляю українською, англійською та польською.</p></details>
+  </div>
+</section>
+
+<section class="end" id="contact"><div class="in">
+  <h2>Розкажіть, що ви створюєте</h2>
+  <p>Оберіть час для дзвінка або напишіть мені в LinkedIn кілька рядків про ваш продукт. Якщо вам зручніше укласти контракт через Upwork, можете найняти мене там.</p>
+  <div class="go"><a class="btn" href="https://calendar.app.google/TPz4eKehrm3MokmG7">Забронювати дзвінок</a><a class="btn" href="https://www.linkedin.com/in/mikolabreslavskiy/">Написати в LinkedIn</a><a class="btn" href="https://www.upwork.com/freelancers/mykolabreslavskyi">Найняти на Upwork</a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="in">
+  <ul id="social" aria-label="Соціальні мережі"><li><a href="https://www.linkedin.com/in/mikolabreslavskiy/">LinkedIn</a></li><li><a href="https://x.com/kolyabres">X</a></li><li><a href="https://www.instagram.com/kolyabres/">Instagram</a></li><li><a href="https://t.me/kolyabres">Telegram</a></li><li><a href="https://t.me/mykol_ai_daily">Telegram-канал</a></li><li><a href="https://github.com/kolyabres">GitHub</a></li><li><a href="https://www.upwork.com/freelancers/mykolabreslavskyi">Upwork</a></li></ul>
+  <ul class="legal"><li><a href="/uk/privacy.html">Приватність</a></li><li><button type="button" id="cookie-settings" hidden>Налаштування cookie</button></li></ul>
+</div></footer>
+<section class="cookies" id="cookies" aria-label="Вибір щодо cookie" hidden>
+  <p>Чи можна використовувати аналітичні cookie? Вони показують мені, коли відвідувач повертається. Якщо ви відмовитеся, я рахуватиму візити без cookie. <a href="/uk/privacy.html">Приватність</a></p>
+  <div><button type="button" id="cookies-no">Відхилити</button><button type="button" id="cookies-yes">Прийняти</button></div>
+</section>
+</body>
+</html>

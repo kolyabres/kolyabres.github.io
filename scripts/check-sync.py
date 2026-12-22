@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Check that the site, llms.txt, sitemap.xml and the GitHub profile README agree."""
+"""Check that the site, its translations, llms.txt, sitemap.xml and the GitHub profile README agree."""
 import html
 import json
 import re
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -45,9 +46,18 @@ graph = {item["@type"]: item for item in data["@graph"]}
 dates = {
     "index.html": graph["ProfilePage"]["dateModified"],
     "llms.txt": re.search(r"Last updated: (\S+?)\.?\n", llms)[1],
-    "sitemap.xml": re.search(r"<lastmod>(.*?)</lastmod>", sitemap)[1],
+    **{f"sitemap.xml {n}": d for n, d in enumerate(re.findall(r"<lastmod>(.*?)</lastmod>", sitemap), 1)},
 }
 check(len(set(dates.values())) == 1, f"dates differ: {dates}")
+
+# Translations
+build = [sys.executable, str(ROOT / "scripts/build-translations.py"), "--check"]
+result = subprocess.run(build, capture_output=True, text=True)
+check(result.returncode == 0, f"translations: {(result.stdout + result.stderr).strip()}")
+for lang in ("uk", "pl"):
+    check(f"<loc>{SITE}{lang}/</loc>" in sitemap, f"sitemap.xml: missing the {lang} page")
+    check(f"({SITE}{lang}/)" in llms, f"llms.txt: missing the {lang} page")
+    check((ROOT / f"og-{lang}.png").is_file(), f"missing file og-{lang}.png")
 
 # Services
 services = [text(s) for s in re.findall(r"<h3>(.*?)</h3>", section(page, "services"))]
@@ -105,4 +115,4 @@ if errors:
     for error in errors:
         print(f"- {error}")
     sys.exit(1)
-print("In sync: site, llms.txt, sitemap.xml and profile README")
+print("In sync: site, translations, llms.txt, sitemap.xml and profile README")

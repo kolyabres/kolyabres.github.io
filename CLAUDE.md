@@ -16,9 +16,14 @@ These describe the same facts and must change together, in the same task:
 - Keep the JSON-LD equal to the visible text, including every question and answer.
 - Set the same date in `dateModified` (JSON-LD), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`).
 - List every image the page uses in `sitemap.xml`, except `og.png`.
-- Regenerate `og.png` when the headline, intro or portrait changes.
+- Regenerate `og.png`, `og-uk.png` and `og-pl.png` when the headline, intro or portrait changes.
+- Update the translations (see below).
 
 Before pushing, run `python3 scripts/check-sync.py`. It reads the published profile README, so push that repository first. Use `--local PATH` to check an unpublished copy. Do not push this repository while the check fails.
+
+## Translations
+
+`uk/` and `pl/` are built files, so never edit them by hand. After any change to `index.html` or `privacy.html`, add the Ukrainian and Polish texts to `translations.json` and run `python3 scripts/build-translations.py`. It stops when a text has no translation. Reviews stay in the original English. Russian browsers must always get the Polish page.
 
 ## Content rules
 
