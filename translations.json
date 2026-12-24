@@ -25,7 +25,8 @@
   "Fractional CTO",
   "Tickets Travel Network, Binary Studio, PROBEGIN",
   "TruClinic, InTouch Health, Teladoc Health",
-  "TypeScript, Node.js, NestJS, React, Next.js, Python, PHP, PostgreSQL, Snowflake, AWS, Azure, Docker, WebRTC"
+  "TypeScript, Node.js, NestJS, React, Next.js, Python, PHP, PostgreSQL, Snowflake, AWS, Azure, Docker, WebRTC",
+  "kolyabres@gmail.com"
  ],
  "texts": {
   "Mykola Breslavskyi | Fractional CTO for AI Products": {
@@ -596,10 +597,6 @@
    "uk": "Ваші права",
    "pl": "Twoje prawa"
   },
-  "You can ask to see or delete data about you, or object to its use.": {
-   "uk": "Ви можете попросити показати або видалити дані про вас чи заперечити проти їх використання.",
-   "pl": "Możesz poprosić o wgląd w dane o Tobie lub ich usunięcie albo sprzeciwić się ich użyciu."
-  },
   ". You can also complain to your data protection authority. In Poland this is UODO.": {
    "uk": ". Ви також можете поскаржитися до органу із захисту даних. У Польщі це UODO.",
    "pl": ". Możesz też złożyć skargę do organu ochrony danych. W Polsce jest to UODO."
@@ -623,6 +620,18 @@
   "GitHub’s privacy statement": {
    "uk": "Політика приватності GitHub",
    "pl": "Zasady prywatności GitHub"
+  },
+  "You can ask to see or delete data about you, or object to its use. Write to": {
+   "uk": "Ви можете попросити показати або видалити дані про вас чи заперечити проти їх використання. Пишіть на",
+   "pl": "Możesz poprosić o wgląd w dane o Tobie lub ich usunięcie albo sprzeciwić się ich użyciu. Napisz na adres"
+  },
+  "or": {
+   "uk": "або",
+   "pl": "lub"
+  },
+  "message me on LinkedIn": {
+   "uk": "у LinkedIn",
+   "pl": "do mnie na LinkedIn"
   }
  }
 }
