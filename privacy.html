@@ -10,11 +10,16 @@
 <link rel="alternate" hreflang="en" href="https://kolyabres.github.io/privacy.html">
 <link rel="alternate" hreflang="uk" href="https://kolyabres.github.io/uk/privacy.html">
 <link rel="alternate" hreflang="pl" href="https://kolyabres.github.io/pl/privacy.html">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* Geist, kept on this website so that no font service sees the visitor. Licence: fonts/OFL.txt */
+@font-face{font-family:Geist;font-weight:400 600;font-display:swap;src:url(/fonts/geist-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Geist;font-weight:400 600;font-display:swap;src:url(/fonts/geist-cyrillic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Geist;font-weight:400 600;font-display:swap;src:url(/fonts/geist-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{color-scheme:light dark}
 body{margin:0;background:light-dark(#fff,#101114);color:light-dark(#101114,#f4f5f7);font:17px/1.6 Geist,"Helvetica Neue",Arial,sans-serif}
 main{max-width:680px;margin-inline:auto;padding:48px 24px 96px}
@@ -37,8 +42,11 @@ a:focus-visible{outline:3px solid;outline-offset:3px;border-radius:6px}
 
 <h2>Cookies</h2>
 <p>If you accept, PostHog stores an identifier in your browser in a cookie and in local storage, so I can see that the same visitor came back. The cookie lasts up to one year.</p>
-<p>If you decline, or don’t choose, your visit is counted without cookies. If you decline, your browser keeps only that choice, so the question isn’t asked again.</p>
+<p>If you decline, or don’t choose, your visit is counted without cookies. If you decline, your browser keeps only that choice, so the question isn’t asked again. If your browser sends a Global Privacy Control signal, I treat it as a decline and don’t show the question.</p>
 <p><a href="/#cookie-settings">Change your cookie choice</a></p>
+
+<h2>How long data is kept</h2>
+<p>PostHog keeps the recorded visits and clicks for one year, and deletes them some time after that. If you accept cookies, the visitor profile linked to your identifier stays until I delete it. You can ask me to do that at any time.</p>
 
 <h2>Language</h2>
 <p>The website chooses English, Ukrainian or Polish from your browser language and time zone. If you pick a language yourself, your browser remembers it in local storage.</p>
@@ -47,12 +55,13 @@ a:focus-visible{outline:3px solid;outline-offset:3px;border-radius:6px}
 <p>Cookies are used only with your consent, which you can withdraw at any time. Counting visits without cookies is based on my legitimate interest in understanding how the website is used.</p>
 
 <h2>Other services</h2>
-<p>The website is hosted on GitHub Pages and loads its font from Google Fonts. Both receive your IP address when the page loads. Links to the booking calendar, LinkedIn, Upwork and other websites follow the privacy rules of those websites.</p>
+<p>The website is hosted on GitHub Pages. GitHub receives your IP address when the page loads and stores it for security purposes. It may process this data in the United States and other countries, and relies on standard contractual clauses and the EU-U.S. Data Privacy Framework. Links to the booking calendar, LinkedIn, Upwork and other websites follow the privacy rules of those websites.</p>
+<p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a></p>
 
 <h2>Your rights</h2>
 <p>You can ask to see or delete data about you, or object to its use. <a href="https://www.linkedin.com/in/mikolabreslavskiy/">Message me on LinkedIn</a>. You can also complain to your data protection authority. In Poland this is UODO.</p>
 
-<p>Last updated: 22 December 2026.</p>
+<p>Last updated: 24 December 2026</p>
 </main>
 </body>
 </html>

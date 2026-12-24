@@ -60,7 +60,7 @@ The page has a canonical address, so search engines treat all these links as one
 
 ## Analytics
 
-The page reports visits and clicks to the PostHog project `kolyabres.github.io` (EU servers) with session recording off. Visits are counted without cookies unless the visitor accepts them in the banner. The choice can be changed with "Cookie settings" at the bottom of the page. `privacy.html` describes all of this. The code runs only on `kolyabres.github.io`, so local previews are not counted. Cookieless tracking must stay enabled in the PostHog project settings, or PostHog discards the events.
+The page reports visits and clicks to the PostHog project `kolyabres.github.io` (EU servers) with session recording off. Visits are counted without cookies unless the visitor accepts them in the banner. A Global Privacy Control signal counts as a decline. The choice can be changed with "Cookie settings" at the bottom of the page. `privacy.html` describes all of this. The code runs only on `kolyabres.github.io`, so local previews are not counted. Cookieless tracking must stay enabled in the PostHog project settings, or PostHog discards the events.
 
 ## Files
 
@@ -73,7 +73,9 @@ The page reports visits and clicks to the PostHog project `kolyabres.github.io` 
 | `translations.json` | Ukrainian and Polish texts |
 | `uk/`, `pl/` | Translated pages, built by the script |
 | `og.png`, `og-uk.png`, `og-pl.png` | Preview images for shared links |
-| `images/`, `mykola.jpg` | Project screenshots and portrait |
+| `images/`, `mykola.jpg` | Project screenshots and portrait, with smaller WebP copies |
+| `fonts/` | Geist font and its licence |
+| `favicon.svg`, `favicon.ico`, `icon-192.png`, `apple-touch-icon.png` | Website icons |
 | `scripts/build-translations.py` | Builds the translated pages |
 | `scripts/check-sync.py` | Checks that the public texts agree |
 | `CLAUDE.md` | Rules for editing, including what must stay in sync |

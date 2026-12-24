@@ -15,6 +15,12 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://kolyabres.github.io/"
 LOCALES = {"uk": "uk_UA", "pl": "pl_PL"}
 PAGES = ("index.html", "privacy.html")
+ENGLISH_MONTHS = "January February March April May June July August September October November December".split()
+MONTHS = {
+    "uk": "січня лютого березня квітня травня червня липня серпня вересня жовтня листопада грудня".split(),
+    "pl": "stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia".split(),
+}
+UPDATED = {"uk": "Оновлено: {} {} {} року", "pl": "Ostatnia aktualizacja: {} {} {}"}
 
 source = json.loads((ROOT / "translations.json").read_text())
 KEEP = set(source["keep"])
@@ -28,6 +34,10 @@ def translate(text, lang):
     core = html.unescape(text.strip())
     if not re.search(r"[^\W\d_]", core):
         return text
+    date = re.fullmatch(r"Last updated: (\d+) (\w+) (\d{4})", core)
+    if date:
+        month = MONTHS[lang][ENGLISH_MONTHS.index(date[2])]
+        return text.replace(core, UPDATED[lang].format(date[1], month, date[3]))
     if core in KEEP:
         used.add(core)
         return text
@@ -49,7 +59,7 @@ def translate_data(value, lang, key=""):
         return lang
     if key in ("name", "text", "description", "jobTitle", "serviceType", "areaServed", "addressLocality"):
         return html.unescape(translate(html.escape(value, quote=False), lang))
-    if key in ("url", "@id") and value in (SITE, SITE + "#page", SITE + "#faq", SITE + "#services"):
+    if key in ("url", "@id") and value in (SITE, SITE + "#page", SITE + "#services"):
         return value.replace(SITE, f"{SITE}{lang}/")
     return value
 
@@ -79,7 +89,7 @@ def build(name, lang):
     page = page.replace('href="/privacy.html"', f'href="/{lang}/privacy.html"')
     page = page.replace('href="/#cookie-settings"', f'href="/{lang}/#cookie-settings"')
     page = page.replace('<a href="/">', f'<a href="/{lang}/">')
-    page = re.sub(r'(src|href)="(favicon\.svg|mykola\.jpg|images/)', r'\1="/\2', page)
+    page = re.sub(r'(src|href)="(mykola\.jpg|images/)', r'\1="/\2', page)
     page = page.replace(' aria-current="true"', "").replace(f'data-lang="{lang}"', f'data-lang="{lang}" aria-current="true"')
 
     # Head

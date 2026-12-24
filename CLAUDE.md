@@ -13,9 +13,10 @@ These describe the same facts and must change together, in the same task:
 
 - Copy changes in role, location, services, projects, jobs, results and links to `llms.txt`.
 - Copy changes in role, location, services, projects, social links and the booking link to the profile README. It is shorter and needs no job list.
-- Keep the JSON-LD equal to the visible text, including every question and answer.
-- Set the same date in `dateModified` (JSON-LD), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`). `dateModified` also needs a time and a time zone, for example `2026-12-24T10:00:00+01:00`, or Google reports it as invalid.
-- List every image the page uses in `sitemap.xml`, except `og.png`.
+- Keep the JSON-LD equal to the visible text. Do not add FAQ markup: Google no longer uses it, so the questions stay as plain text.
+- Set the same date in `dateModified` (JSON-LD), the footer (`Last updated: 24 December 2026`), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`). `dateModified` also needs a time and a time zone, for example `2026-12-24T10:00:00+01:00`, or Google reports it as invalid.
+- List every image the page uses in `sitemap.xml`, except `og.png`. List the JPG, not its WebP copies.
+- When a project screenshot or the portrait changes, make its WebP copies in `images/` again (800 and 1600 px wide, the portrait 440 and 800 px) with `cwebp -q 80 -resize WIDTH 0`.
 - Regenerate `og.png`, `og-uk.png` and `og-pl.png` when the headline, intro or portrait changes.
 - Update the translations (see below).
 
@@ -34,7 +35,7 @@ Before pushing, run `python3 scripts/check-sync.py`. It reads the published prof
 
 ## Privacy page
 
-`privacy.html` must describe what the page really does. Update it in the same task when analytics settings, cookies, fonts or other outside services change. Keep the Accept and Decline buttons equal in size and style.
+`privacy.html` must describe what the page really does. Update it in the same task when analytics settings, cookies, fonts or other outside services change. Change its `Last updated` date only when its text changes. Keep the Accept and Decline buttons equal in size and style. A Global Privacy Control signal counts as a decline. Fonts are served from `fonts/`, never from Google Fonts.
 
 ## Tracked links
 

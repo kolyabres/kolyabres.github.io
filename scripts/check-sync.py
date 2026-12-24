@@ -6,6 +6,7 @@ import re
 import subprocess
 import sys
 import urllib.request
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -51,6 +52,8 @@ dates = {
     "llms.txt": re.search(r"Last updated: (\S+?)\.?\n", llms)[1],
     **{f"sitemap.xml {n}": d for n, d in enumerate(re.findall(r"<lastmod>(.*?)</lastmod>", sitemap), 1)},
 }
+shown = re.search(r"Last updated: (\d+ \w+ \d{4})", page)
+dates["index.html footer"] = datetime.strptime(shown[1], "%d %B %Y").date().isoformat() if shown else "missing"
 check(len(set(dates.values())) == 1, f"dates differ: {dates}")
 
 # Translations
@@ -86,17 +89,20 @@ for name in re.findall(r"<li><h3>(.*?)</h3>", projects):
 for dates_, job in re.findall(r'<li><p class="soft">(.*?)</p><div><h3>(.*?)</h3>', section(page, "experience")):
     check(f"- {text(dates_).replace('–', '-')}: {text(job)}," in llms, f"llms.txt: missing job {text(dates_)} {text(job)!r}")
 
-# Questions and answers
-shown = [(text(q), text(a)) for q, a in re.findall(r"<summary>(.*?)</summary><p>(.*?)</p>", page)]
-marked = [(q["name"], q["acceptedAnswer"]["text"]) for q in graph["FAQPage"]["mainEntity"]]
-check(shown == marked, "questions in JSON-LD differ from the page")
-
 # Images
 used = {SITE + src for src in re.findall(r'<img src="(.*?)"', page)}
 listed = set(re.findall(r"<image:loc>(.*?)</image:loc>", sitemap))
 check(used == listed, f"sitemap.xml: images differ: {sorted(used ^ listed)}")
 for url in used | listed:
     check((ROOT / url.removeprefix(SITE)).is_file(), f"missing file for {url}")
+
+for name in ("index.html", "privacy.html"):
+    source = (ROOT / name).read_text()
+    local = re.findall(r'(?:href="|url\()/([\w./-]+\.(?:woff2|ico|png|svg))', source)
+    local += re.findall(r"/([\w./-]+\.webp) \d+w", source)
+    for path in local:
+        check((ROOT / path).is_file(), f"{name}: missing file {path}")
+    check("fonts.googleapis.com" not in source, f"{name}: must not load Google Fonts, privacy.html says so")
 
 # Links
 check(f'rel="canonical" href="{SITE}"' in page, "index.html: wrong canonical address")

@@ -572,10 +572,6 @@
    "uk": "Якщо ви погодитеся, PostHog збереже у вашому браузері ідентифікатор у файлі cookie та локальному сховищі, щоб я бачив, що повернувся той самий відвідувач. Файл cookie діє до одного року.",
    "pl": "Jeśli się zgodzisz, PostHog zapisze w Twojej przeglądarce identyfikator w pliku cookie i w pamięci lokalnej, abym widział, że wrócił ten sam odwiedzający. Plik cookie jest ważny do jednego roku."
   },
-  "If you decline, or don’t choose, your visit is counted without cookies. If you decline, your browser keeps only that choice, so the question isn’t asked again.": {
-   "uk": "Якщо ви відмовитеся або нічого не оберете, ваш візит буде пораховано без cookie. У разі відмови браузер збереже лише цей вибір, щоб не питати знову.",
-   "pl": "Jeśli odmówisz lub nic nie wybierzesz, Twoja wizyta zostanie policzona bez cookie. W razie odmowy przeglądarka zapamięta tylko ten wybór, aby nie pytać ponownie."
-  },
   "Change your cookie choice": {
    "uk": "Змінити вибір щодо cookie",
    "pl": "Zmień wybór dotyczący cookie"
@@ -596,10 +592,6 @@
    "uk": "Інші сервіси",
    "pl": "Inne usługi"
   },
-  "The website is hosted on GitHub Pages and loads its font from Google Fonts. Both receive your IP address when the page loads. Links to the booking calendar, LinkedIn, Upwork and other websites follow the privacy rules of those websites.": {
-   "uk": "Сайт розміщено на GitHub Pages, а шрифт завантажується з Google Fonts. Обидва сервіси отримують вашу IP-адресу під час завантаження сторінки. На календар бронювання, LinkedIn, Upwork та інші сайти, на які ведуть посилання, поширюються їхні власні правила приватності.",
-   "pl": "Strona jest hostowana na GitHub Pages i pobiera czcionkę z Google Fonts. Oba serwisy otrzymują Twój adres IP podczas ładowania strony. Kalendarz rezerwacji, LinkedIn, Upwork i inne strony, do których prowadzą linki, mają własne zasady prywatności."
-  },
   "Your rights": {
    "uk": "Ваші права",
    "pl": "Twoje prawa"
@@ -612,9 +604,25 @@
    "uk": ". Ви також можете поскаржитися до органу із захисту даних. У Польщі це UODO.",
    "pl": ". Możesz też złożyć skargę do organu ochrony danych. W Polsce jest to UODO."
   },
-  "Last updated: 22 December 2026.": {
-   "uk": "Оновлено: 22 грудня 2026 року.",
-   "pl": "Ostatnia aktualizacja: 22 grudnia 2026."
+  "If you decline, or don’t choose, your visit is counted without cookies. If you decline, your browser keeps only that choice, so the question isn’t asked again. If your browser sends a Global Privacy Control signal, I treat it as a decline and don’t show the question.": {
+   "uk": "Якщо ви відмовитеся або нічого не оберете, ваш візит буде пораховано без cookie. У разі відмови браузер збереже лише цей вибір, щоб не питати знову. Якщо ваш браузер надсилає сигнал Global Privacy Control, я вважаю це відмовою і не показую запитання.",
+   "pl": "Jeśli odmówisz lub nic nie wybierzesz, Twoja wizyta zostanie policzona bez cookie. W razie odmowy przeglądarka zapamięta tylko ten wybór, aby nie pytać ponownie. Jeśli Twoja przeglądarka wysyła sygnał Global Privacy Control, traktuję to jako odmowę i nie wyświetlam pytania."
+  },
+  "How long data is kept": {
+   "uk": "Скільки зберігаються дані",
+   "pl": "Jak długo przechowywane są dane"
+  },
+  "PostHog keeps the recorded visits and clicks for one year, and deletes them some time after that. If you accept cookies, the visitor profile linked to your identifier stays until I delete it. You can ask me to do that at any time.": {
+   "uk": "PostHog зберігає записані візити й кліки один рік і видаляє їх через деякий час після цього. Якщо ви погодитеся на cookie, профіль відвідувача, пов’язаний з вашим ідентифікатором, зберігається, доки я його не видалю. Ви можете попросити про це будь-коли.",
+   "pl": "PostHog przechowuje zapisane wizyty i kliknięcia przez rok, a jakiś czas później je usuwa. Jeśli zaakceptujesz cookie, profil odwiedzającego powiązany z Twoim identyfikatorem pozostaje, dopóki go nie usunę. Możesz o to poprosić w dowolnym momencie."
+  },
+  "The website is hosted on GitHub Pages. GitHub receives your IP address when the page loads and stores it for security purposes. It may process this data in the United States and other countries, and relies on standard contractual clauses and the EU-U.S. Data Privacy Framework. Links to the booking calendar, LinkedIn, Upwork and other websites follow the privacy rules of those websites.": {
+   "uk": "Сайт розміщено на GitHub Pages. GitHub отримує вашу IP-адресу під час завантаження сторінки та зберігає її з міркувань безпеки. Він може обробляти ці дані у США та інших країнах і спирається на стандартні договірні положення та EU-U.S. Data Privacy Framework. На календар бронювання, LinkedIn, Upwork та інші сайти, на які ведуть посилання, поширюються їхні власні правила приватності.",
+   "pl": "Strona jest hostowana na GitHub Pages. GitHub otrzymuje Twój adres IP podczas ładowania strony i przechowuje go ze względów bezpieczeństwa. Może przetwarzać te dane w Stanach Zjednoczonych i innych krajach, opierając się na standardowych klauzulach umownych oraz EU-U.S. Data Privacy Framework. Kalendarz rezerwacji, LinkedIn, Upwork i inne strony, do których prowadzą linki, mają własne zasady prywatności."
+  },
+  "GitHub’s privacy statement": {
+   "uk": "Політика приватності GitHub",
+   "pl": "Zasady prywatności GitHub"
   }
  }
 }
