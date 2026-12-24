@@ -14,7 +14,7 @@ These describe the same facts and must change together, in the same task:
 - Copy changes in role, location, services, projects, jobs, results and links to `llms.txt`.
 - Copy changes in role, location, services, projects, social links and the booking link to the profile README. It is shorter and needs no job list.
 - Keep the JSON-LD equal to the visible text, including every question and answer.
-- Set the same date in `dateModified` (JSON-LD), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`).
+- Set the same date in `dateModified` (JSON-LD), `Last updated` (`llms.txt`) and `lastmod` (`sitemap.xml`). `dateModified` also needs a time and a time zone, for example `2026-12-24T10:00:00+01:00`, or Google reports it as invalid.
 - List every image the page uses in `sitemap.xml`, except `og.png`.
 - Regenerate `og.png`, `og-uk.png` and `og-pl.png` when the headline, intro or portrait changes.
 - Update the translations (see below).

@@ -42,9 +42,12 @@ else:
 data = json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S)[1])
 graph = {item["@type"]: item for item in data["@graph"]}
 
-# Dates
+# Dates. Google needs a time and a time zone in dateModified, the other files hold only the date.
+modified = graph["ProfilePage"]["dateModified"]
+full = re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(Z|[+-]\d\d:\d\d)", modified)
+check(full, f"dateModified needs a time and a time zone: {modified}")
 dates = {
-    "index.html": graph["ProfilePage"]["dateModified"],
+    "index.html": modified[:10],
     "llms.txt": re.search(r"Last updated: (\S+?)\.?\n", llms)[1],
     **{f"sitemap.xml {n}": d for n, d in enumerate(re.findall(r"<lastmod>(.*?)</lastmod>", sitemap), 1)},
 }
